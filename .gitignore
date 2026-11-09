@@ -12,3 +12,4 @@ node_modules/
 reports/
 test-results/
 playwright-report/
+.playwright-mcp/
