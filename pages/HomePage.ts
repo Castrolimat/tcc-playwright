@@ -5,6 +5,7 @@ export class HomePage {
   readonly linkSignupLogin: Locator;
   readonly linkLogout: Locator;
   readonly linkDeleteAccount: Locator;
+  readonly linkProducts: Locator;
 
   constructor(private readonly page: Page) {
     this.tituloPrincipal = page.getByRole('heading', {
@@ -13,6 +14,11 @@ export class HomePage {
     this.linkSignupLogin = page.getByRole('link', { name: 'Signup / Login' });
     this.linkLogout = page.getByRole('link', { name: 'Logout' });
     this.linkDeleteAccount = page.getByRole('link', { name: 'Delete Account' });
+    this.linkProducts = page.getByRole('link', { name: 'Products' });
+  }
+
+  async clicarProducts() {
+    await this.linkProducts.click();
   }
 
   async clicarDeleteAccount() {

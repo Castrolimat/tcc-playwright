@@ -36,6 +36,23 @@ passos 10 e 11 marcam os dois checkboxes; passo 12 usa os dados de `criarUsuario
 (país "India"); "username" do passo 16 = nomeCadastro (mesmo formato da I-05); no
 passo 18, verificar "ACCOUNT DELETED!" e clicar em Continue, sem verificar nada depois.
 
+## I-09 — "Verify user is navigated to ALL PRODUCTS page successfully" (TC08, passo 5)
+Decisão (2026-11-09): a URL é `https://automationexercise.com/products` E o título
+"All Products" está visível.
+
+## I-10 — "The products list is visible" (TC08, passo 6)
+Decisão (2026-11-09): o primeiro produto da lista está visível na tela (não se confere
+a quantidade total de produtos).
+
+## I-11 — "User is landed to product detail page" (TC08, passo 8)
+Decisão (2026-11-09): a URL é `https://automationexercise.com/product_details/1`
+(o primeiro produto da lista, "first product" = primeiro card de ALL PRODUCTS).
+
+## I-12 — "Verify that detail detail is visible: product name, category, price, availability, condition, brand" (TC08, passo 9)
+Decisão (2026-11-09): conferir os seis campos, com os valores do produto "Blue Top":
+nome "Blue Top", "Category: Women > Tops", preço "Rs. 500", "Availability: In Stock",
+"Condition: New", "Brand: Polo".
+
 ## I-03 — "Navigate to url 'http://automationexercise.com'" (passo 2, todos os casos)
 Decisão (2026-11-09): usar a URL literal do caso, `http://automationexercise.com`
 (o site redireciona para https). Sem `baseURL`.
