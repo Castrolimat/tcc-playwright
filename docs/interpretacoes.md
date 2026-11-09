@@ -53,6 +53,19 @@ Decisão (2026-11-09): conferir os seis campos, com os valores do produto "Blue 
 nome "Blue Top", "Category: Women > Tops", preço "Rs. 500", "Availability: In Stock",
 "Condition: New", "Brand: Polo".
 
+## I-13 — "Verify all the products related to search are visible" (TC09, passo 8)
+Decisão (2026-11-09): com a busca "Top" (BUSCA_PRODUTO), a lista tem exatamente 14
+produtos e os 14 nomes estão visíveis: Blue Top, Winter Top, Summer White Top, Madame
+Top For Women, Fancy Green Top, Sleeves Printed Top - White, Half Sleeves Top Schiffli
+Detailing - Pink, Frozen Tops For Kids, Full Sleeves Top Cherry - Pink, Printed Off
+Shoulder Top - White, Sleeves Top and Short - Blue & Pink, Little Girls Mr. Panda Shirt,
+Colour Blocked Shirt – Sky Blue, Lace Top For Women. (Os dois "Shirt" entram porque a
+busca do site também olha a categoria "Tops & Shirts".)
+
+## I-14 — Passos 5 e 7 do TC09
+Decisão (2026-11-09): passo 5 como a I-09 (URL `/products` e título "All Products");
+passo 7: título "Searched Products" visível e URL `https://automationexercise.com/products?search=Top`.
+
 ## I-03 — "Navigate to url 'http://automationexercise.com'" (passo 2, todos os casos)
 Decisão (2026-11-09): usar a URL literal do caso, `http://automationexercise.com`
 (o site redireciona para https). Sem `baseURL`.

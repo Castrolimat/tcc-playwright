@@ -70,7 +70,7 @@
           "hasTouch": false,
           "defaultBrowserType": "chromium",
           "_optionConnectOptions": {
-            "wsEndpoint": "ws://127.0.0.1:53875/cd1febfccad43918316822803ad72aa4"
+            "wsEndpoint": "ws://127.0.0.1:49243/034dc4dd2307346c86fcef33c12b5c1e"
           }
         },
         "dependencies": [],
@@ -112,13 +112,13 @@
   },
   "suites": [
     {
-      "title": "tc08-produtos-detalhe.spec.ts",
-      "file": "tc08-produtos-detalhe.spec.ts",
+      "title": "tc09-busca-produto.spec.ts",
+      "file": "tc09-busca-produto.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "TC08 - Verify All Products and product detail page",
+          "title": "TC09 - Search Product",
           "ok": true,
           "tags": [],
           "tests": [
@@ -133,7 +133,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 8258,
+                  "duration": 8224,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -145,38 +145,34 @@
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 4296
+                      "duration": 4013
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 150
+                      "duration": 158
                     },
                     {
                       "title": "4. Click on 'Products' button",
-                      "duration": 790
+                      "duration": 549
                     },
                     {
                       "title": "5. Verify user is navigated to ALL PRODUCTS page successfully",
-                      "duration": 729
+                      "duration": 759
                     },
                     {
-                      "title": "6. The products list is visible",
-                      "duration": 43
+                      "title": "6. Enter product name in search input and click search button",
+                      "duration": 1145
                     },
                     {
-                      "title": "7. Click on 'View Product' of first product",
-                      "duration": 1122
+                      "title": "7. Verify 'SEARCHED PRODUCTS' is visible",
+                      "duration": 540
                     },
                     {
-                      "title": "8. User is landed to product detail page",
-                      "duration": 312
-                    },
-                    {
-                      "title": "9. Verify that detail detail is visible: product name, category, price, availability, condition, brand",
-                      "duration": 236
+                      "title": "8. Verify all the products related to search are visible",
+                      "duration": 349
                     }
                   ],
-                  "startTime": "2026-11-09T15:12:27.586Z",
+                  "startTime": "2026-11-09T15:18:34.740Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -184,9 +180,9 @@
               "status": "expected"
             }
           ],
-          "id": "d7e5454ed803a564a3f5-bd3580320a63724a4c9e",
-          "file": "tc08-produtos-detalhe.spec.ts",
-          "line": 3,
+          "id": "dbb16aa2640623ae2829-ed4a04c40ce0bc29a2d8",
+          "file": "tc09-busca-produto.spec.ts",
+          "line": 22,
           "column": 1
         }
       ]
@@ -194,8 +190,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-09T15:12:24.407Z",
-    "duration": 12186.694,
+    "startTime": "2026-11-09T15:18:31.506Z",
+    "duration": 12155.601999999999,
     "expected": 1,
     "skipped": 0,
     "unexpected": 0,

@@ -4,15 +4,39 @@ import type { Locator, Page } from '@playwright/test';
 export class ProductsPage {
   readonly tituloAllProducts: Locator;
   readonly cardsDeProdutos: Locator;
+  readonly campoBusca: Locator;
+  readonly botaoBusca: Locator;
+  readonly tituloSearchedProducts: Locator;
 
-  constructor(page: Page) {
+  constructor(private readonly page: Page) {
     this.tituloAllProducts = page.getByRole('heading', { name: 'All Products' });
+    this.campoBusca = page.getByPlaceholder('Search Product');
+    // O botão de busca não tem texto nem data-qa: usa-se o id.
+    this.botaoBusca = page.locator('#submit_search');
+    this.tituloSearchedProducts = page.getByRole('heading', { name: 'Searched Products' });
     // O site não tem data-qa nos cards: usa-se a classe do wrapper de cada produto.
     this.cardsDeProdutos = page.locator('.features_items .product-image-wrapper');
   }
 
   get primeiroCard(): Locator {
     return this.cardsDeProdutos.first();
+  }
+
+  /** Nome de um produto na lista (o card tem uma cópia no overlay de hover; usa-se a visível). */
+  nomeDoProduto(nome: string): Locator {
+    return this.cardsDeProdutos.locator('.productinfo p').filter({ hasText: nome });
+  }
+
+  get nomesDosProdutos(): Locator {
+    return this.cardsDeProdutos.locator('.productinfo p');
+  }
+
+  async preencherBusca(termo: string) {
+    await this.campoBusca.fill(termo);
+  }
+
+  async clicarBuscar() {
+    await this.botaoBusca.click();
   }
 
   async clicarViewProductDoPrimeiro() {
