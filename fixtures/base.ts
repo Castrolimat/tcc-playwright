@@ -2,12 +2,18 @@ import { test as base, expect } from '@playwright/test';
 import dominiosBloqueados from '../data/dominios-bloqueados.json';
 import { HomePage } from '../pages/HomePage';
 import { LoginPage } from '../pages/LoginPage';
+import { SignupPage } from '../pages/SignupPage';
+import { AccountInfoPage } from '../pages/AccountInfoPage';
+import { ContaConfirmacaoPage } from '../pages/ContaConfirmacaoPage';
 
 // Os page objects são registrados aqui conforme nascem com os casos,
 // cada um instanciado com a `page` do teste.
 type PageObjects = {
   homePage: HomePage;
   loginPage: LoginPage;
+  signupPage: SignupPage;
+  accountInfoPage: AccountInfoPage;
+  contaConfirmacaoPage: ContaConfirmacaoPage;
 };
 
 function dominioBloqueado(hostname: string): boolean {
@@ -22,6 +28,15 @@ export const test = base.extend<PageObjects & { bloqueioDeAnuncios: void }>({
   },
   loginPage: async ({ page }, use) => {
     await use(new LoginPage(page));
+  },
+  signupPage: async ({ page }, use) => {
+    await use(new SignupPage(page));
+  },
+  accountInfoPage: async ({ page }, use) => {
+    await use(new AccountInfoPage(page));
+  },
+  contaConfirmacaoPage: async ({ page }, use) => {
+    await use(new ContaConfirmacaoPage(page));
   },
 
   // Auto: roda em todo teste. Está no contexto para cobrir também pop-ups/abas.

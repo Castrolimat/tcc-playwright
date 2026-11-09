@@ -4,6 +4,7 @@ export class HomePage {
   readonly tituloPrincipal: Locator;
   readonly linkSignupLogin: Locator;
   readonly linkLogout: Locator;
+  readonly linkDeleteAccount: Locator;
 
   constructor(private readonly page: Page) {
     this.tituloPrincipal = page.getByRole('heading', {
@@ -11,6 +12,11 @@ export class HomePage {
     });
     this.linkSignupLogin = page.getByRole('link', { name: 'Signup / Login' });
     this.linkLogout = page.getByRole('link', { name: 'Logout' });
+    this.linkDeleteAccount = page.getByRole('link', { name: 'Delete Account' });
+  }
+
+  async clicarDeleteAccount() {
+    await this.linkDeleteAccount.click();
   }
 
   /** Cabeçalho "Logged in as <nome>" exibido após o login. */

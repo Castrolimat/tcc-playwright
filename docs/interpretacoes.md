@@ -25,6 +25,17 @@ no cabeçalho.
 Decisão (2026-11-09): a URL é `https://automationexercise.com/login` E o texto
 "Login to your account" está visível.
 
+## I-07 — "Fill details: Title, Name, Email, Password, Date of birth" (TC01, passo 9)
+Decisão (2026-11-09): preencher apenas Title (Mr), Password e Date of birth. Name e
+Email já chegam preenchidos pelo passo 6 (e o Email é desabilitado): não redigitar
+nem mexer neles. Manual: igual.
+
+## I-08 — Dados do TC01 (passos 6, 10, 11, 12, 16, 18)
+Decisão (2026-11-09): passo 6 usa nomeCadastro e o e-mail único de `criarUsuario()`;
+passos 10 e 11 marcam os dois checkboxes; passo 12 usa os dados de `criarUsuario()`
+(país "India"); "username" do passo 16 = nomeCadastro (mesmo formato da I-05); no
+passo 18, verificar "ACCOUNT DELETED!" e clicar em Continue, sem verificar nada depois.
+
 ## I-03 — "Navigate to url 'http://automationexercise.com'" (passo 2, todos os casos)
 Decisão (2026-11-09): usar a URL literal do caso, `http://automationexercise.com`
 (o site redireciona para https). Sem `baseURL`.
