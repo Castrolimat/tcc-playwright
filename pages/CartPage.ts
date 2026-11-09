@@ -13,6 +13,16 @@ export class CartPage {
     return this.linhas.nth(indice);
   }
 
+  /** Linhas cuja descrição contém o nome do produto. */
+  linhasDoProduto(nome: string): Locator {
+    return this.linhas.filter({ hasText: nome });
+  }
+
+  /** Clica no "X" da linha `indice` (o link do X não tem texto nem data-qa). */
+  async removerLinha(indice: number) {
+    await this.linha(indice).locator('.cart_delete a').click();
+  }
+
   descricao(indice: number): Locator {
     return this.linha(indice).locator('.cart_description');
   }

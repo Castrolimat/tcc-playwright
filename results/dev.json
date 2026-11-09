@@ -70,7 +70,7 @@
           "hasTouch": false,
           "defaultBrowserType": "chromium",
           "_optionConnectOptions": {
-            "wsEndpoint": "ws://127.0.0.1:49807/b34bca1d8f6ae55607cf9523a76d1660"
+            "wsEndpoint": "ws://127.0.0.1:60319/36e32b3142fdf21e928c476663b1d873"
           }
         },
         "dependencies": [],
@@ -112,13 +112,13 @@
   },
   "suites": [
     {
-      "title": "tc13-quantidade-carrinho.spec.ts",
-      "file": "tc13-quantidade-carrinho.spec.ts",
+      "title": "tc17-remover-carrinho.spec.ts",
+      "file": "tc17-remover-carrinho.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "TC13 - Verify Product quantity in Cart",
+          "title": "TC17 - Remove Products From Cart",
           "ok": true,
           "tags": [],
           "tests": [
@@ -133,7 +133,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 12565,
+                  "duration": 8711,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -141,42 +141,38 @@
                   "steps": [
                     {
                       "title": "1. Launch browser",
-                      "duration": 1
+                      "duration": 0
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 3454
+                      "duration": 3462
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 151
+                      "duration": 152
                     },
                     {
-                      "title": "4. Click 'View Product' for any product on home page",
-                      "duration": 1171
+                      "title": "4. Add products to cart",
+                      "duration": 3538
                     },
                     {
-                      "title": "5. Verify product detail is opened",
-                      "duration": 247
+                      "title": "5. Click 'Cart' button",
+                      "duration": 506
                     },
                     {
-                      "title": "6. Increase quantity to 4",
-                      "duration": 277
+                      "title": "6. Verify that cart page is displayed",
+                      "duration": 233
                     },
                     {
-                      "title": "7. Click 'Add to cart' button",
-                      "duration": 99
+                      "title": "7. Click 'X' button corresponding to particular product",
+                      "duration": 58
                     },
                     {
-                      "title": "8. Click 'View Cart' button",
-                      "duration": 1507
-                    },
-                    {
-                      "title": "9. Verify that product is displayed in cart page with exact quantity",
-                      "duration": 287
+                      "title": "8. Verify that product is removed from the cart",
+                      "duration": 360
                     }
                   ],
-                  "startTime": "2026-11-09T15:28:35.589Z",
+                  "startTime": "2026-11-09T15:32:51.730Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -184,9 +180,9 @@
               "status": "expected"
             }
           ],
-          "id": "c66a7fb06165a730fffc-8f946c41e6c937db362e",
-          "file": "tc13-quantidade-carrinho.spec.ts",
-          "line": 5,
+          "id": "be6012d7f5db9406c9f9-2c014a25ec92e15a7fa0",
+          "file": "tc17-remover-carrinho.spec.ts",
+          "line": 3,
           "column": 1
         }
       ]
@@ -194,8 +190,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-09T15:28:32.367Z",
-    "duration": 16573.415,
+    "startTime": "2026-11-09T15:32:48.439Z",
+    "duration": 12620.74,
     "expected": 1,
     "skipped": 0,
     "unexpected": 0,

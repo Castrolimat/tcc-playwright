@@ -94,6 +94,18 @@ Atenção (manual também): começar com o carrinho vazio. O carrinho fica na se
 navegador e produtos de execuções anteriores somam à quantidade (visto na exploração:
 5 em vez de 4). O Playwright usa um contexto limpo a cada teste.
 
+## I-21 — "Add products to cart" (TC17, passo 4)
+Decisão (2026-11-09): os dois primeiros produtos da home ("Blue Top" e "Men Tshirt"),
+cada um com hover no card e "Add to cart"; clicar "Continue Shopping" depois de cada um.
+
+## I-22 — "Verify that cart page is displayed" (TC17, passo 6)
+Decisão (2026-11-09): a URL é `https://automationexercise.com/view_cart` E as duas
+linhas, "Blue Top" e "Men Tshirt", estão visíveis.
+
+## I-23 — "Click 'X' button corresponding to particular product" e passo 8 (TC17, passos 7 e 8)
+Decisão (2026-11-09): remover o primeiro produto do carrinho ("Blue Top"). No passo 8,
+o carrinho tem exatamente 1 linha, "Men Tshirt", e nenhuma linha com "Blue Top".
+
 ## I-03 — "Navigate to url 'http://automationexercise.com'" (passo 2, todos os casos)
 Decisão (2026-11-09): usar a URL literal do caso, `http://automationexercise.com`
 (o site redireciona para https). Sem `baseURL`.
