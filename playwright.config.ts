@@ -21,8 +21,9 @@ export default defineConfig({
     ['html', { outputFolder: `reports/${rodada}`, open: 'never' }],
   ],
   use: {
-    baseURL: 'https://automationexercise.com',
     headless: false,
+    actionTimeout: 15_000,
+    navigationTimeout: 30_000,
     screenshot: 'only-on-failure',
     video: 'off',
     trace: rodadaOficial ? 'off' : 'retain-on-failure',

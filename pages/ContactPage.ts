@@ -13,8 +13,6 @@ export class ContactPage {
   readonly mensagemSucesso: Locator;
   readonly botaoHome: Locator;
 
-  private dialogoAceito: Promise<string> | undefined;
-
   constructor(private readonly page: Page) {
     this.tituloGetInTouch = page.getByRole('heading', { name: 'Get In Touch' });
     this.campoNome = page.locator('[data-qa="name"]');
@@ -44,27 +42,19 @@ export class ContactPage {
     await this.campoArquivo.setInputFiles(path.resolve(__dirname, '..', arquivo));
   }
 
-  /** Registra o aceite do diálogo nativo (confirm). Deve ser chamado antes do clique em Submit. */
-  prepararAceiteDoDialogo() {
-    this.dialogoAceito = new Promise<string>((resolve) => {
-      this.page.once('dialog', async (dialogo) => {
-        const mensagem = dialogo.message();
-        await dialogo.accept();
-        resolve(mensagem);
-      });
-    });
-  }
-
-  async clicarSubmit() {
-    await this.botaoSubmit.click();
-  }
-
-  /** Espera o diálogo registrado ser aceito (o "OK"). */
-  async aguardarAceiteDoDialogo() {
-    if (!this.dialogoAceito) {
-      throw new Error('prepararAceiteDoDialogo() não foi chamado antes do Submit.');
-    }
-    await this.dialogoAceito;
+  /**
+   * Clica em Submit e aceita o diálogo nativo (confirm) que ele abre.
+   * O confirm bloqueia o clique até ser respondido, por isso a espera do diálogo e o
+   * clique rodam juntos; se o diálogo não abrir, waitForEvent falha no actionTimeout.
+   */
+  async clicarSubmitEAceitarDialogo() {
+    // O site liga o confirm num script inline depois do Google Maps (síncrono e lento):
+    // antes do "load", o Submit envia o form sem abrir o diálogo.
+    await this.page.waitForLoadState('load');
+    await Promise.all([
+      this.page.waitForEvent('dialog').then((dialogo) => dialogo.accept()),
+      this.botaoSubmit.click(),
+    ]);
   }
 
   async clicarHome() {

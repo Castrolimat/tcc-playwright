@@ -10,14 +10,18 @@ export class HomePage {
   readonly linkContactUs: Locator;
 
   constructor(private readonly page: Page) {
-    this.tituloPrincipal = page.getByRole('heading', {
+    // O título se repete nos 3 slides do carrossel; na troca de slide mais de um fica
+    // visível. Só o slide atual tem a classe "active" (docs/interpretacoes.md, I-01).
+    this.tituloPrincipal = page.locator('#slider-carousel .item.active').getByRole('heading', {
       name: 'Full-Fledged practice website for Automation Engineers',
     });
     this.linkSignupLogin = page.getByRole('link', { name: 'Signup / Login' });
     this.linkLogout = page.getByRole('link', { name: 'Logout' });
     this.linkDeleteAccount = page.getByRole('link', { name: 'Delete Account' });
-    this.linkProducts = page.getByRole('link', { name: 'Products' });
-    this.linkCart = page.getByRole('link', { name: 'Cart' });
+    // O nome acessível começa com o glifo do ícone (ex.: " Products"), então `exact: true`
+    // não casa. A regex ancorada equivale ao exato: aceita só o ícone antes do rótulo.
+    this.linkProducts = page.getByRole('link', { name: /^\W*Products$/ });
+    this.linkCart = page.getByRole('link', { name: /^\W*Cart$/ });
     this.linkContactUs = page.getByRole('link', { name: 'Contact us' });
   }
 
@@ -27,7 +31,12 @@ export class HomePage {
 
   /** Passa o mouse no card (indice 0 = primeiro) da lista "Features Items" e clica no "Add to cart" do overlay. */
   async adicionarAoCarrinhoPeloHover(indice: number) {
+    // Antes do "load" o layout ainda se mexe e o clique no overlay erra o alvo.
+    await this.page.waitForLoadState('load');
     const card = this.page.locator('.features_items .product-image-wrapper').nth(indice);
+    // Card inteiro na tela antes do hover: se o "Add to cart" do overlay ficar fora dela,
+    // o clique rola a página, o mouse sai do card e o overlay some.
+    await card.getByRole('link', { name: 'View Product' }).scrollIntoViewIfNeeded();
     await card.hover();
     await card.locator('.overlay-content').getByText('Add to cart').click();
   }
@@ -53,9 +62,9 @@ export class HomePage {
     await this.linkDeleteAccount.click();
   }
 
-  /** Cabeçalho "Logged in as <nome>" exibido após o login. */
+  /** Cabeçalho "Logged in as <nome>" exibido após o login (só no #header, nome exato). */
   textoLogadoComo(nome: string): Locator {
-    return this.page.getByText(`Logged in as ${nome}`);
+    return this.page.locator('#header').getByText(`Logged in as ${nome}`, { exact: true });
   }
 
   async clicarLogout() {

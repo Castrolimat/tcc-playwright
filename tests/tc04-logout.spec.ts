@@ -1,9 +1,15 @@
 import { test, expect } from '../fixtures/base';
 
 test('TC04 - Logout User', async ({ homePage, loginPage, page }) => {
-  const email = process.env.CONTA_FIXA_EMAIL!;
-  const senha = process.env.CONTA_FIXA_SENHA!;
-  const nome = process.env.CONTA_FIXA_NOME!;
+  const email = process.env.CONTA_FIXA_EMAIL;
+  const senha = process.env.CONTA_FIXA_SENHA;
+  const nome = process.env.CONTA_FIXA_NOME;
+  const faltando = Object.entries({ CONTA_FIXA_NOME: nome, CONTA_FIXA_EMAIL: email, CONTA_FIXA_SENHA: senha })
+    .filter(([, valor]) => !valor)
+    .map(([chave]) => chave);
+  if (!nome || !email || !senha) {
+    throw new Error(`Variáveis ausentes no .env: ${faltando.join(', ')}. Configure a conta fixa antes de rodar o TC04.`);
+  }
 
   await test.step('1. Launch browser', async () => {
     // Navegador aberto pelo Playwright (ver docs/interpretacoes.md, I-02).

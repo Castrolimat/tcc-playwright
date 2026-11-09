@@ -7,10 +7,10 @@ export class CartPage {
   /** Link "Register / Login" do modal que abre ao tentar o checkout sem estar logado. */
   readonly linkRegisterLogin: Locator;
 
-  constructor(page: Page) {
+  constructor(private readonly page: Page) {
     this.linhas = page.locator('#cart_info_table tbody tr');
     // O botão é um <a> sem href: não tem role de link.
-    this.botaoProceedToCheckout = page.getByText('Proceed To Checkout');
+    this.botaoProceedToCheckout = page.getByText('Proceed To Checkout', { exact: true });
     this.linkRegisterLogin = page.locator('#checkoutModal').getByRole('link', { name: 'Register / Login' });
   }
 
@@ -32,9 +32,11 @@ export class CartPage {
     return this.linhas.filter({ hasText: nome });
   }
 
-  /** Clica no "X" da linha `indice` (o link do X não tem texto nem data-qa). */
-  async removerLinha(indice: number) {
-    await this.linha(indice).locator('.cart_delete a').click();
+  /** Clica no "X" da linha do produto `nome` (o link do X não tem texto nem data-qa). */
+  async removerProduto(nome: string) {
+    // O "X" só funciona depois que o script do site é carregado: antes do "load", o clique não faz nada.
+    await this.page.waitForLoadState('load');
+    await this.linhasDoProduto(nome).locator('.cart_delete a').click();
   }
 
   descricao(indice: number): Locator {

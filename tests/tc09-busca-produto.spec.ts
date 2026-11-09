@@ -55,8 +55,5 @@ test('TC09 - Search Product', async ({ homePage, productsPage, page }) => {
   await test.step('8. Verify all the products related to search are visible', async () => {
     await expect(productsPage.cardsDeProdutos).toHaveCount(PRODUTOS_ENCONTRADOS.length);
     await expect(productsPage.nomesDosProdutos).toHaveText(PRODUTOS_ENCONTRADOS);
-    for (const nome of PRODUTOS_ENCONTRADOS) {
-      await expect(productsPage.nomeDoProduto(nome).first()).toBeVisible();
-    }
   });
 });

@@ -33,7 +33,12 @@ export class ProductsPage {
 
   /** Passa o mouse no card (indice 0 = primeiro) e clica no "Add to cart" do overlay. */
   async adicionarAoCarrinhoPeloHover(indice: number) {
+    // Antes do "load" o layout ainda se mexe e o clique no overlay erra o alvo.
+    await this.page.waitForLoadState('load');
     const card = this.cardsDeProdutos.nth(indice);
+    // Card inteiro na tela antes do hover: se o "Add to cart" do overlay ficar fora dela,
+    // o clique rola a página, o mouse sai do card e o overlay some.
+    await card.getByRole('link', { name: 'View Product' }).scrollIntoViewIfNeeded();
     await card.hover();
     await card.locator('.overlay-content').getByText('Add to cart').click();
   }
@@ -43,6 +48,8 @@ export class ProductsPage {
   }
 
   async clicarBuscar() {
+    // A busca é feita por script do site: clicado antes do "load", o botão não faz nada.
+    await this.page.waitForLoadState('load');
     await this.botaoBusca.click();
   }
 

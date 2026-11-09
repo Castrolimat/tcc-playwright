@@ -7,11 +7,18 @@ Decisão (2026-11-09): a home está visível quando a URL é a raiz do site
 (`https://automationexercise.com/`) E o título (heading) "Full-Fledged practice
 website for Automation Engineers" está visível.
 Manual: conferir a URL e ver esse texto na tela.
+Revisão (2026-11-09): o título se repete nos 3 slides do carrossel e, na troca de slide,
+mais de um fica visível. No código, procura-se o título só no slide atual
+(`#slider-carousel .item.active`). A execução manual não muda.
 
 ## I-02 — "Launch browser" (passo 1, todos os casos)
 Decisão (2026-11-09): sem ação nem verificação própria; o navegador é aberto pelo
 Playwright. No código, o passo existe como `test.step` vazio, apenas para manter a
 numeração. Manual: abrir o navegador.
+
+## I-03 — "Navigate to url 'http://automationexercise.com'" (passo 2, todos os casos)
+Decisão (2026-11-09): usar a URL literal do caso, `http://automationexercise.com`
+(o site redireciona para https). Sem `baseURL`.
 
 ## I-04 — "Enter correct email address and password" (TC04, passo 6)
 Decisão (2026-11-09): usar a conta fixa do `.env` (CONTA_FIXA_EMAIL / CONTA_FIXA_SENHA).
@@ -75,17 +82,18 @@ Decisão (2026-11-09): o carrinho tem exatamente 2 linhas, e as linhas são "Blu
 e "Men Tshirt", nessa ordem.
 
 ## I-17 — "Verify their prices, quantity and total price" (TC12, passo 10)
-Decisão (2026-11-09): para cada uma das duas linhas: preço lido da tela; quantidade = 1;
-total = preço × quantidade (calculado a partir do preço lido). Hoje: Rs. 500 / 1 / Rs. 500
-e Rs. 400 / 1 / Rs. 400.
+Decisão (2026-11-09, revisada em 2026-11-09): conferir valores fixos (preço / quantidade /
+total) em cada linha, na ordem do carrinho: "Blue Top" = Rs. 500 / 1 / Rs. 500 e
+"Men Tshirt" = Rs. 400 / 1 / Rs. 400. Nada é calculado a partir do preço lido da tela.
 
 ## I-18 — "Click 'View Product' for any product on home page" (TC13, passo 4)
 Decisão (2026-11-09): o primeiro produto da lista "Features Items" da home (hoje
 "Blue Top", `/product_details/1`).
 
 ## I-19 — "Verify product detail is opened" (TC13, passo 5)
-Decisão (2026-11-09, aplicada por analogia à I-11; proposta pelo Claude sem consulta e confirmada pelo pesquisador em 2026-11-09): a URL é
-`https://automationexercise.com/product_details/1`.
+Decisão (2026-11-09, aplicada por analogia à I-11; proposta pelo Claude sem consulta e confirmada pelo pesquisador em 2026-11-09; revisada em 2026-11-09): a URL é
+`https://automationexercise.com/product_details/1` E o nome do produto "Blue Top" está
+visível na página de detalhe.
 
 ## I-20 — "Increase quantity to 4" e passo 9 (TC13, passos 6 e 9)
 Decisão (2026-11-09): no passo 6, definir 4 no campo "Quantity" (substituir o 1 inicial).
@@ -154,6 +162,27 @@ texto "Congratulations! Your order has been confirmed!" visível.
 Decisão (2026-11-09): "Delete Account" da conta recém-criada (nunca a fixa); verificar
 "ACCOUNT DELETED!" visível e clicar em Continue, sem verificar nada depois.
 
-## I-03 — "Navigate to url 'http://automationexercise.com'" (passo 2, todos os casos)
-Decisão (2026-11-09): usar a URL literal do caso, `http://automationexercise.com`
-(o site redireciona para https). Sem `baseURL`.
+## Decisões técnicas da revisão
+Itens da revisão de código que NÃO foram aplicados, e por quê:
+- E-mail fixo do TC03: é o mesmo e-mail digitado na execução manual.
+- Senha das contas descartáveis no código: é dado de teste, como na ficha impressa da execução manual.
+- `results/` versionado: de propósito, é o dado bruto do TCC.
+- Sem teardown de contas órfãs: seria um passo que a execução manual não tem.
+- Bloqueio de anúncios interceptando todas as requisições: o navegador manual faz o mesmo bloqueio, com custo igual.
+- Refatorações de duplicação entre HomePage e ProductsPage: adiadas (só afetam manutenibilidade).
+- Regex na URL da home: hipótese ainda a confirmar nas validações. (O carrossel foi resolvido na I-01.)
+
+Ajustes de sincronização aplicados depois das execuções de 2026-11-09 (só no código; a
+execução manual não muda, porque a pessoa naturalmente espera a página carregar e vê o botão
+antes de clicar):
+- Espera pelo `load` antes de clicar em Submit (TC06): o site só liga o `confirm` depois de
+  carregar o script do Google Maps; antes disso, o form é enviado sem abrir o diálogo.
+- Espera pelo `load` antes do hover em "Add to cart" (TC12, TC14, TC17).
+- Rolagem até o card inteiro ficar na tela antes do hover (TC12, TC14, TC17): se o "Add to cart"
+  do overlay ficar fora da tela, o clique rola a página, o mouse sai do card e o overlay some.
+- Espera pelo `load` antes de clicar na lupa da busca (TC09): a busca é feita por script do
+  site; clicado antes, o botão não faz nada.
+- Espera pelo `load` antes de clicar no "X" do carrinho (TC17): pelo mesmo motivo, o clique
+  antes do carregamento não remove o produto.
+- Links "Products" e "Cart" com regex ancorada (`/^\W*Products$/`, `/^\W*Cart$/`) em vez de
+  `exact: true`: o nome acessível começa com o glifo do ícone, então o texto exato não casa.

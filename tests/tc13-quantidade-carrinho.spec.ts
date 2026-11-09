@@ -28,6 +28,7 @@ test('TC13 - Verify Product quantity in Cart', async ({
 
   await test.step('5. Verify product detail is opened', async () => {
     await expect(page).toHaveURL('https://automationexercise.com/product_details/1');
+    await expect(productDetailPage.nome('Blue Top')).toBeVisible();
   });
 
   await test.step('6. Increase quantity to 4', async () => {

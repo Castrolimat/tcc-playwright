@@ -33,12 +33,12 @@ test('TC17 - Remove Products From Cart', async ({ homePage, cartModal, cartPage,
   });
 
   await test.step("7. Click 'X' button corresponding to particular product", async () => {
-    await cartPage.removerLinha(0);
+    await cartPage.removerProduto('Blue Top');
   });
 
   await test.step('8. Verify that product is removed from the cart', async () => {
     await expect(cartPage.linhas).toHaveCount(1);
-    await expect(cartPage.descricao(0)).toContainText('Men Tshirt');
+    await expect(cartPage.linhasDoProduto('Men Tshirt')).toBeVisible();
     await expect(cartPage.linhasDoProduto('Blue Top')).toHaveCount(0);
   });
 });

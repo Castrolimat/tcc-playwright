@@ -37,13 +37,13 @@ test('TC06 - Contact Us Form', async ({ homePage, contactPage, page }) => {
   });
 
   await test.step("8. Click 'Submit' button", async () => {
-    // O diálogo nativo abre ao clicar: o aceite é registrado antes (I-25).
-    contactPage.prepararAceiteDoDialogo();
-    await contactPage.clicarSubmit();
+    // O diálogo nativo abre ao clicar e bloqueia o clique até ser respondido:
+    // a espera do diálogo e o aceite (o "OK" do passo 9) rodam junto com o clique (I-25).
+    await contactPage.clicarSubmitEAceitarDialogo();
   });
 
   await test.step('9. Click OK button', async () => {
-    await contactPage.aguardarAceiteDoDialogo();
+    // O OK já foi aceito no passo 8, junto com o clique em Submit (I-25).
   });
 
   await test.step("10. Verify success message 'Success! Your details have been submitted successfully.' is visible", async () => {

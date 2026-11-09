@@ -1,11 +1,10 @@
 import { test, expect } from '../fixtures/base';
 
-const QUANTIDADE_ESPERADA = 1;
-
-/** Converte "Rs. 500" em 500. */
-function valorEmRupias(texto: string): number {
-  return Number(texto.replace(/\D/g, ''));
-}
+// Valores esperados por linha, na ordem do carrinho (docs/interpretacoes.md, I-17).
+const LINHAS_ESPERADAS = [
+  { preco: 'Rs. 500', quantidade: '1', total: 'Rs. 500' }, // Blue Top
+  { preco: 'Rs. 400', quantidade: '1', total: 'Rs. 400' }, // Men Tshirt
+];
 
 test('TC12 - Add Products in Cart', async ({ homePage, productsPage, cartModal, cartPage, page }) => {
   await test.step('1. Launch browser', async () => {
@@ -48,11 +47,10 @@ test('TC12 - Add Products in Cart', async ({ homePage, productsPage, cartModal, 
   });
 
   await test.step('10. Verify their prices, quantity and total price', async () => {
-    for (const indice of [0, 1]) {
-      await expect(cartPage.preco(indice)).toHaveText(/Rs\. \d+/);
-      const preco = valorEmRupias(await cartPage.preco(indice).innerText());
-      await expect(cartPage.quantidade(indice)).toHaveText(String(QUANTIDADE_ESPERADA));
-      await expect(cartPage.total(indice)).toHaveText(`Rs. ${preco * QUANTIDADE_ESPERADA}`);
+    for (const [indice, esperado] of LINHAS_ESPERADAS.entries()) {
+      await expect(cartPage.preco(indice)).toHaveText(esperado.preco);
+      await expect(cartPage.quantidade(indice)).toHaveText(esperado.quantidade);
+      await expect(cartPage.total(indice)).toHaveText(esperado.total);
     }
   });
 });
