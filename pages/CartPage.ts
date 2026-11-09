@@ -3,9 +3,23 @@ import type { Locator, Page } from '@playwright/test';
 /** Página /view_cart. A tabela não tem data-qa: usam-se o id da tabela e as classes das células. */
 export class CartPage {
   readonly linhas: Locator;
+  readonly botaoProceedToCheckout: Locator;
+  /** Link "Register / Login" do modal que abre ao tentar o checkout sem estar logado. */
+  readonly linkRegisterLogin: Locator;
 
   constructor(page: Page) {
     this.linhas = page.locator('#cart_info_table tbody tr');
+    // O botão é um <a> sem href: não tem role de link.
+    this.botaoProceedToCheckout = page.getByText('Proceed To Checkout');
+    this.linkRegisterLogin = page.locator('#checkoutModal').getByRole('link', { name: 'Register / Login' });
+  }
+
+  async clicarProceedToCheckout() {
+    await this.botaoProceedToCheckout.click();
+  }
+
+  async clicarRegisterLogin() {
+    await this.linkRegisterLogin.click();
   }
 
   /** Linha do carrinho na posição `indice` (0 = primeira). */

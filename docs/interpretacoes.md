@@ -121,6 +121,39 @@ Decisão (2026-11-09): clicar no botão verde "Home" da mensagem de sucesso (nã
 menu). A home está visível como na I-01: URL `https://automationexercise.com/` E o título
 "Full-Fledged practice website for Automation Engineers" visível.
 
+## I-27 — "Fill all details in Signup and create account" (TC14, passo 9)
+Decisão (2026-11-09, por analogia ao TC01 — I-07 e I-08; confirmar): mesmos passos 6 a 13
+do TC01: nome e e-mail único no Signup; Title (Mr), Password e Date of birth (Name e Email
+não são redigitados); os dois checkboxes marcados; endereço e demais dados de
+`criarUsuario()`; Create Account.
+
+## I-28 — Passos 4 a 6 e 11 a 13 do TC14
+Decisão (2026-11-09): passo 4 como a I-21 (dois primeiros produtos da home, hover e
+"Add to cart", "Continue Shopping" depois de cada); passo 6 como a I-22 (URL `/view_cart` e
+as duas linhas visíveis); passo 8 = link "Register / Login" do modal que abre ao clicar
+em "Proceed To Checkout"; passo 11 = "Logged in as" + nome de cadastro (I-05); passos 12 e
+13 = "Cart" do menu e "Proceed To Checkout" (já logado, abre `/checkout` direto).
+
+## I-29 — "Verify Address Details and Review Your Order" (TC14, passo 14)
+Decisão (2026-11-09): títulos "Address Details" e "Review Your Order" visíveis; endereço de
+entrega ("YOUR DELIVERY ADDRESS") e de cobrança ("YOUR BILLING ADDRESS") contendo
+"Mr. Thiago Lima FeMASS Rua Teste 100 Apto 1 Macae Rio de Janeiro 27930000 India 22999999999"
+(dados do cadastro); revisão com "Blue Top", "Men Tshirt" e "Total Amount Rs. 900".
+
+## I-30 — Passos 15 a 17 do TC14
+Decisão (2026-11-09): passo 15 = texto de COMENTARIO_PEDIDO no campo de comentário e
+"Place Order"; passo 16 = dados de CARTAO (nome, número, CVC, mês, ano); passo 17 = botão
+"Pay and Confirm Order".
+
+## I-31 — "Verify success message 'Your order has been placed successfully!'" (TC14, passo 18)
+Decisão (2026-11-09): esse texto só aparece oculto/instantâneo em /payment. Verificar a tela
+final: URL `https://automationexercise.com/payment_done/900`, título "ORDER PLACED!" visível e
+texto "Congratulations! Your order has been confirmed!" visível.
+
+## I-32 — Passos 19 e 20 do TC14
+Decisão (2026-11-09): "Delete Account" da conta recém-criada (nunca a fixa); verificar
+"ACCOUNT DELETED!" visível e clicar em Continue, sem verificar nada depois.
+
 ## I-03 — "Navigate to url 'http://automationexercise.com'" (passo 2, todos os casos)
 Decisão (2026-11-09): usar a URL literal do caso, `http://automationexercise.com`
 (o site redireciona para https). Sem `baseURL`.

@@ -70,7 +70,7 @@
           "hasTouch": false,
           "defaultBrowserType": "chromium",
           "_optionConnectOptions": {
-            "wsEndpoint": "ws://127.0.0.1:50302/76fe49aa99eefa2914756200cbcecfff"
+            "wsEndpoint": "ws://127.0.0.1:59857/fc46da552fcfb1e7d76d7e8de273c525"
           }
         },
         "dependencies": [],
@@ -112,13 +112,13 @@
   },
   "suites": [
     {
-      "title": "tc06-contato.spec.ts",
-      "file": "tc06-contato.spec.ts",
+      "title": "tc14-pedido-cadastro-checkout.spec.ts",
+      "file": "tc14-pedido-cadastro-checkout.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "TC06 - Contact Us Form",
+          "title": "TC14 - Place Order: Register while Checkout",
           "ok": true,
           "tags": [],
           "tests": [
@@ -133,7 +133,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 8072,
+                  "duration": 24212,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -145,46 +145,82 @@
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 4164
+                      "duration": 3501
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 167
+                      "duration": 144
                     },
                     {
-                      "title": "4. Click on 'Contact Us' button",
-                      "duration": 460
+                      "title": "4. Add products to cart",
+                      "duration": 3039
                     },
                     {
-                      "title": "5. Verify 'GET IN TOUCH' is visible",
-                      "duration": 248
+                      "title": "5. Click 'Cart' button",
+                      "duration": 520
                     },
                     {
-                      "title": "6. Enter name, email, subject and message",
-                      "duration": 250
+                      "title": "6. Verify that cart page is displayed",
+                      "duration": 363
                     },
                     {
-                      "title": "7. Upload file",
-                      "duration": 229
+                      "title": "7. Click Proceed To Checkout",
+                      "duration": 76
                     },
                     {
-                      "title": "8. Click 'Submit' button",
-                      "duration": 135
+                      "title": "8. Click 'Register / Login' button",
+                      "duration": 509
                     },
                     {
-                      "title": "9. Click OK button",
-                      "duration": 2
+                      "title": "9. Fill all details in Signup and create account",
+                      "duration": 3208
                     },
                     {
-                      "title": "10. Verify success message 'Success! Your details have been submitted successfully.' is visible",
-                      "duration": 22
+                      "title": "10. Verify 'ACCOUNT CREATED!' and click 'Continue' button",
+                      "duration": 706
                     },
                     {
-                      "title": "11. Click 'Home' button and verify that landed to home page successfully",
-                      "duration": 1363
+                      "title": "11. Verify ' Logged in as username' at top",
+                      "duration": 435
+                    },
+                    {
+                      "title": "12.Click 'Cart' button",
+                      "duration": 709
+                    },
+                    {
+                      "title": "13. Click 'Proceed To Checkout' button",
+                      "duration": 756
+                    },
+                    {
+                      "title": "14. Verify Address Details and Review Your Order",
+                      "duration": 326
+                    },
+                    {
+                      "title": "15. Enter description in comment text area and click 'Place Order'",
+                      "duration": 1178
+                    },
+                    {
+                      "title": "16. Enter payment details: Name on Card, Card Number, CVC, Expiration date",
+                      "duration": 241
+                    },
+                    {
+                      "title": "17. Click 'Pay and Confirm Order' button",
+                      "duration": 1784
+                    },
+                    {
+                      "title": "18. Verify success message 'Your order has been placed successfully!'",
+                      "duration": 251
+                    },
+                    {
+                      "title": "19. Click 'Delete Account' button",
+                      "duration": 404
+                    },
+                    {
+                      "title": "20. Verify 'ACCOUNT DELETED!' and click 'Continue' button",
+                      "duration": 693
                     }
                   ],
-                  "startTime": "2026-11-09T15:42:00.596Z",
+                  "startTime": "2026-11-09T15:47:40.994Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -192,8 +228,8 @@
               "status": "expected"
             }
           ],
-          "id": "27cef9e7c8a9e5ccbdd7-0999ae892e4f0bfc9b1e",
-          "file": "tc06-contato.spec.ts",
+          "id": "17067026be1a308959f6-011a0dd28821fe2162f0",
+          "file": "tc14-pedido-cadastro-checkout.spec.ts",
           "line": 4,
           "column": 1
         }
@@ -202,8 +238,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-09T15:41:57.312Z",
-    "duration": 12092.203,
+    "startTime": "2026-11-09T15:47:37.798Z",
+    "duration": 27944.458,
     "expected": 1,
     "skipped": 0,
     "unexpected": 0,
