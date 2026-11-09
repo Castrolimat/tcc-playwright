@@ -8,6 +8,7 @@ import { ContaConfirmacaoPage } from '../pages/ContaConfirmacaoPage';
 import { ProductsPage } from '../pages/ProductsPage';
 import { ProductDetailPage } from '../pages/ProductDetailPage';
 import { CartPage } from '../pages/CartPage';
+import { CartModal } from '../pages/CartModal';
 
 // Os page objects são registrados aqui conforme nascem com os casos,
 // cada um instanciado com a `page` do teste.
@@ -20,6 +21,7 @@ type PageObjects = {
   productsPage: ProductsPage;
   productDetailPage: ProductDetailPage;
   cartPage: CartPage;
+  cartModal: CartModal;
 };
 
 function dominioBloqueado(hostname: string): boolean {
@@ -52,6 +54,9 @@ export const test = base.extend<PageObjects & { bloqueioDeAnuncios: void }>({
   },
   cartPage: async ({ page }, use) => {
     await use(new CartPage(page));
+  },
+  cartModal: async ({ page }, use) => {
+    await use(new CartModal(page));
   },
 
   // Auto: roda em todo teste. Está no contexto para cobrir também pop-ups/abas.

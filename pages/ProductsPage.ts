@@ -38,14 +38,6 @@ export class ProductsPage {
     await card.locator('.overlay-content').getByText('Add to cart').click();
   }
 
-  async clicarContinueShopping() {
-    await this.page.getByRole('button', { name: 'Continue Shopping' }).click();
-  }
-
-  async clicarViewCart() {
-    await this.page.getByRole('link', { name: 'View Cart' }).click();
-  }
-
   async preencherBusca(termo: string) {
     await this.campoBusca.fill(termo);
   }

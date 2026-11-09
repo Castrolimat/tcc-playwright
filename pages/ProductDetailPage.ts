@@ -3,9 +3,22 @@ import type { Locator, Page } from '@playwright/test';
 /** Página /product_details/{id}. Os dados ficam em .product-information (sem data-qa). */
 export class ProductDetailPage {
   private readonly informacoes: Locator;
+  readonly campoQuantidade: Locator;
+  readonly botaoAddToCart: Locator;
 
   constructor(page: Page) {
     this.informacoes = page.locator('.product-information');
+    // O campo "Quantity" não tem data-qa nem label associada: usa-se o id.
+    this.campoQuantidade = page.locator('#quantity');
+    this.botaoAddToCart = page.getByRole('button', { name: 'Add to cart' });
+  }
+
+  async definirQuantidade(quantidade: number) {
+    await this.campoQuantidade.fill(String(quantidade));
+  }
+
+  async clicarAddToCart() {
+    await this.botaoAddToCart.click();
   }
 
   nome(texto: string): Locator {

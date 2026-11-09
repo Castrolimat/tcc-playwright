@@ -17,6 +17,15 @@ export class HomePage {
     this.linkProducts = page.getByRole('link', { name: 'Products' });
   }
 
+  /** "View Product" do primeiro card da lista "Features Items" da home. */
+  async clicarViewProductDoPrimeiro() {
+    await this.page
+      .locator('.features_items .product-image-wrapper')
+      .first()
+      .getByRole('link', { name: 'View Product' })
+      .click();
+  }
+
   async clicarProducts() {
     await this.linkProducts.click();
   }

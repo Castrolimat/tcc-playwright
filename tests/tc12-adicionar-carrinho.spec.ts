@@ -7,7 +7,7 @@ function valorEmRupias(texto: string): number {
   return Number(texto.replace(/\D/g, ''));
 }
 
-test('TC12 - Add Products in Cart', async ({ homePage, productsPage, cartPage, page }) => {
+test('TC12 - Add Products in Cart', async ({ homePage, productsPage, cartModal, cartPage, page }) => {
   await test.step('1. Launch browser', async () => {
     // Navegador aberto pelo Playwright (ver docs/interpretacoes.md, I-02).
   });
@@ -30,7 +30,7 @@ test('TC12 - Add Products in Cart', async ({ homePage, productsPage, cartPage, p
   });
 
   await test.step("6. Click 'Continue Shopping' button", async () => {
-    await productsPage.clicarContinueShopping();
+    await cartModal.clicarContinueShopping();
   });
 
   await test.step("7. Hover over second product and click 'Add to cart'", async () => {
@@ -38,7 +38,7 @@ test('TC12 - Add Products in Cart', async ({ homePage, productsPage, cartPage, p
   });
 
   await test.step("8. Click 'View Cart' button", async () => {
-    await productsPage.clicarViewCart();
+    await cartModal.clicarViewCart();
   });
 
   await test.step('9. Verify both products are added to Cart', async () => {

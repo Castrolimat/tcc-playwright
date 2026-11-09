@@ -79,6 +79,21 @@ Decisão (2026-11-09): para cada uma das duas linhas: preço lido da tela; quant
 total = preço × quantidade (calculado a partir do preço lido). Hoje: Rs. 500 / 1 / Rs. 500
 e Rs. 400 / 1 / Rs. 400.
 
+## I-18 — "Click 'View Product' for any product on home page" (TC13, passo 4)
+Decisão (2026-11-09): o primeiro produto da lista "Features Items" da home (hoje
+"Blue Top", `/product_details/1`).
+
+## I-19 — "Verify product detail is opened" (TC13, passo 5)
+Decisão (2026-11-09, aplicada por analogia à I-11; confirmar): a URL é
+`https://automationexercise.com/product_details/1`.
+
+## I-20 — "Increase quantity to 4" e passo 9 (TC13, passos 6 e 9)
+Decisão (2026-11-09): no passo 6, definir 4 no campo "Quantity" (substituir o 1 inicial).
+No passo 9, o carrinho tem a linha "Blue Top" com quantidade 4.
+Atenção (manual também): começar com o carrinho vazio. O carrinho fica na sessão do
+navegador e produtos de execuções anteriores somam à quantidade (visto na exploração:
+5 em vez de 4). O Playwright usa um contexto limpo a cada teste.
+
 ## I-03 — "Navigate to url 'http://automationexercise.com'" (passo 2, todos os casos)
 Decisão (2026-11-09): usar a URL literal do caso, `http://automationexercise.com`
 (o site redireciona para https). Sem `baseURL`.

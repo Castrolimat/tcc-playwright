@@ -70,7 +70,7 @@
           "hasTouch": false,
           "defaultBrowserType": "chromium",
           "_optionConnectOptions": {
-            "wsEndpoint": "ws://127.0.0.1:64129/1125c392f8e59aa33976e423eb881012"
+            "wsEndpoint": "ws://127.0.0.1:49807/b34bca1d8f6ae55607cf9523a76d1660"
           }
         },
         "dependencies": [],
@@ -112,13 +112,13 @@
   },
   "suites": [
     {
-      "title": "tc12-adicionar-carrinho.spec.ts",
-      "file": "tc12-adicionar-carrinho.spec.ts",
+      "title": "tc13-quantidade-carrinho.spec.ts",
+      "file": "tc13-quantidade-carrinho.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "TC12 - Add Products in Cart",
+          "title": "TC13 - Verify Product quantity in Cart",
           "ok": true,
           "tags": [],
           "tests": [
@@ -133,7 +133,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 14506,
+                  "duration": 12565,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -141,46 +141,42 @@
                   "steps": [
                     {
                       "title": "1. Launch browser",
-                      "duration": 0
+                      "duration": 1
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 3782
+                      "duration": 3454
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 157
+                      "duration": 151
                     },
                     {
-                      "title": "4. Click 'Products' button",
-                      "duration": 496
+                      "title": "4. Click 'View Product' for any product on home page",
+                      "duration": 1171
                     },
                     {
-                      "title": "5. Hover over first product and click 'Add to cart'",
-                      "duration": 1903
+                      "title": "5. Verify product detail is opened",
+                      "duration": 247
                     },
                     {
-                      "title": "6. Click 'Continue Shopping' button",
-                      "duration": 518
+                      "title": "6. Increase quantity to 4",
+                      "duration": 277
                     },
                     {
-                      "title": "7. Hover over second product and click 'Add to cart'",
-                      "duration": 1029
+                      "title": "7. Click 'Add to cart' button",
+                      "duration": 99
                     },
                     {
                       "title": "8. Click 'View Cart' button",
-                      "duration": 816
+                      "duration": 1507
                     },
                     {
-                      "title": "9. Verify both products are added to Cart",
-                      "duration": 248
-                    },
-                    {
-                      "title": "10. Verify their prices, quantity and total price",
-                      "duration": 223
+                      "title": "9. Verify that product is displayed in cart page with exact quantity",
+                      "duration": 287
                     }
                   ],
-                  "startTime": "2026-11-09T15:23:49.286Z",
+                  "startTime": "2026-11-09T15:28:35.589Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -188,9 +184,9 @@
               "status": "expected"
             }
           ],
-          "id": "d140379182df4f63738f-5c96fbee0a16b776de92",
-          "file": "tc12-adicionar-carrinho.spec.ts",
-          "line": 10,
+          "id": "c66a7fb06165a730fffc-8f946c41e6c937db362e",
+          "file": "tc13-quantidade-carrinho.spec.ts",
+          "line": 5,
           "column": 1
         }
       ]
@@ -198,8 +194,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-09T15:23:45.984Z",
-    "duration": 18477.29,
+    "startTime": "2026-11-09T15:28:32.367Z",
+    "duration": 16573.415,
     "expected": 1,
     "skipped": 0,
     "unexpected": 0,
