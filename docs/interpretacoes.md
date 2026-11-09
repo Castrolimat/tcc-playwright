@@ -84,7 +84,7 @@ Decisão (2026-11-09): o primeiro produto da lista "Features Items" da home (hoj
 "Blue Top", `/product_details/1`).
 
 ## I-19 — "Verify product detail is opened" (TC13, passo 5)
-Decisão (2026-11-09, aplicada por analogia à I-11; confirmar): a URL é
+Decisão (2026-11-09, aplicada por analogia à I-11; proposta pelo Claude sem consulta e confirmada pelo pesquisador em 2026-11-09): a URL é
 `https://automationexercise.com/product_details/1`.
 
 ## I-20 — "Increase quantity to 4" e passo 9 (TC13, passos 6 e 9)
@@ -122,7 +122,7 @@ menu). A home está visível como na I-01: URL `https://automationexercise.com/`
 "Full-Fledged practice website for Automation Engineers" visível.
 
 ## I-27 — "Fill all details in Signup and create account" (TC14, passo 9)
-Decisão (2026-11-09, por analogia ao TC01 — I-07 e I-08; confirmar): mesmos passos 6 a 13
+Decisão (2026-11-09, por analogia ao TC01 — I-07 e I-08; proposta pelo Claude sem consulta e confirmada pelo pesquisador em 2026-11-09): mesmos passos 6 a 13
 do TC01: nome e e-mail único no Signup; Title (Mr), Password e Date of birth (Name e Email
 não são redigitados); os dois checkboxes marcados; endereço e demais dados de
 `criarUsuario()`; Create Account.
