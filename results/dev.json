@@ -70,7 +70,7 @@
           "hasTouch": false,
           "defaultBrowserType": "chromium",
           "_optionConnectOptions": {
-            "wsEndpoint": "ws://127.0.0.1:60319/36e32b3142fdf21e928c476663b1d873"
+            "wsEndpoint": "ws://127.0.0.1:50302/76fe49aa99eefa2914756200cbcecfff"
           }
         },
         "dependencies": [],
@@ -112,13 +112,13 @@
   },
   "suites": [
     {
-      "title": "tc17-remover-carrinho.spec.ts",
-      "file": "tc17-remover-carrinho.spec.ts",
+      "title": "tc06-contato.spec.ts",
+      "file": "tc06-contato.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "TC17 - Remove Products From Cart",
+          "title": "TC06 - Contact Us Form",
           "ok": true,
           "tags": [],
           "tests": [
@@ -133,7 +133,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 8711,
+                  "duration": 8072,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -141,38 +141,50 @@
                   "steps": [
                     {
                       "title": "1. Launch browser",
-                      "duration": 0
+                      "duration": 1
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 3462
+                      "duration": 4164
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 152
+                      "duration": 167
                     },
                     {
-                      "title": "4. Add products to cart",
-                      "duration": 3538
+                      "title": "4. Click on 'Contact Us' button",
+                      "duration": 460
                     },
                     {
-                      "title": "5. Click 'Cart' button",
-                      "duration": 506
+                      "title": "5. Verify 'GET IN TOUCH' is visible",
+                      "duration": 248
                     },
                     {
-                      "title": "6. Verify that cart page is displayed",
-                      "duration": 233
+                      "title": "6. Enter name, email, subject and message",
+                      "duration": 250
                     },
                     {
-                      "title": "7. Click 'X' button corresponding to particular product",
-                      "duration": 58
+                      "title": "7. Upload file",
+                      "duration": 229
                     },
                     {
-                      "title": "8. Verify that product is removed from the cart",
-                      "duration": 360
+                      "title": "8. Click 'Submit' button",
+                      "duration": 135
+                    },
+                    {
+                      "title": "9. Click OK button",
+                      "duration": 2
+                    },
+                    {
+                      "title": "10. Verify success message 'Success! Your details have been submitted successfully.' is visible",
+                      "duration": 22
+                    },
+                    {
+                      "title": "11. Click 'Home' button and verify that landed to home page successfully",
+                      "duration": 1363
                     }
                   ],
-                  "startTime": "2026-11-09T15:32:51.730Z",
+                  "startTime": "2026-11-09T15:42:00.596Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -180,9 +192,9 @@
               "status": "expected"
             }
           ],
-          "id": "be6012d7f5db9406c9f9-2c014a25ec92e15a7fa0",
-          "file": "tc17-remover-carrinho.spec.ts",
-          "line": 3,
+          "id": "27cef9e7c8a9e5ccbdd7-0999ae892e4f0bfc9b1e",
+          "file": "tc06-contato.spec.ts",
+          "line": 4,
           "column": 1
         }
       ]
@@ -190,8 +202,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-09T15:32:48.439Z",
-    "duration": 12620.74,
+    "startTime": "2026-11-09T15:41:57.312Z",
+    "duration": 12092.203,
     "expected": 1,
     "skipped": 0,
     "unexpected": 0,

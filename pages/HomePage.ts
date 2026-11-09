@@ -7,6 +7,7 @@ export class HomePage {
   readonly linkDeleteAccount: Locator;
   readonly linkProducts: Locator;
   readonly linkCart: Locator;
+  readonly linkContactUs: Locator;
 
   constructor(private readonly page: Page) {
     this.tituloPrincipal = page.getByRole('heading', {
@@ -17,6 +18,11 @@ export class HomePage {
     this.linkDeleteAccount = page.getByRole('link', { name: 'Delete Account' });
     this.linkProducts = page.getByRole('link', { name: 'Products' });
     this.linkCart = page.getByRole('link', { name: 'Cart' });
+    this.linkContactUs = page.getByRole('link', { name: 'Contact us' });
+  }
+
+  async clicarContactUs() {
+    await this.linkContactUs.click();
   }
 
   /** Passa o mouse no card (indice 0 = primeiro) da lista "Features Items" e clica no "Add to cart" do overlay. */

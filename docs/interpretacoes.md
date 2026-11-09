@@ -106,6 +106,21 @@ linhas, "Blue Top" e "Men Tshirt", estão visíveis.
 Decisão (2026-11-09): remover o primeiro produto do carrinho ("Blue Top"). No passo 8,
 o carrinho tem exatamente 1 linha, "Men Tshirt", e nenhuma linha com "Blue Top".
 
+## I-24 — Passos 4 a 7 do TC06
+Decisão (2026-11-09): passo 4 = link "Contact us" do menu; passo 5 = título "GET IN TOUCH"
+visível (sem verificar URL); passo 6 = dados de `CONTATO` (nome, e-mail, assunto,
+mensagem); passo 7 = anexar o arquivo `CONTATO.arquivo` (data/arquivo-contato.txt).
+
+## I-25 — "Click OK button" (TC06, passo 9)
+Decisão (2026-11-09): o "OK" é o diálogo nativo do navegador ("Press OK to proceed!") que
+abre ao clicar em Submit. Só se aceita o diálogo; não se verifica a mensagem dele.
+Manual: clicar em OK no diálogo.
+
+## I-26 — "Click 'Home' button and verify that landed to home page successfully" (TC06, passo 11)
+Decisão (2026-11-09): clicar no botão verde "Home" da mensagem de sucesso (não o link do
+menu). A home está visível como na I-01: URL `https://automationexercise.com/` E o título
+"Full-Fledged practice website for Automation Engineers" visível.
+
 ## I-03 — "Navigate to url 'http://automationexercise.com'" (passo 2, todos os casos)
 Decisão (2026-11-09): usar a URL literal do caso, `http://automationexercise.com`
 (o site redireciona para https). Sem `baseURL`.
