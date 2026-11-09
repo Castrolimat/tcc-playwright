@@ -66,6 +66,19 @@ busca do site também olha a categoria "Tops & Shirts".)
 Decisão (2026-11-09): passo 5 como a I-09 (URL `/products` e título "All Products");
 passo 7: título "Searched Products" visível e URL `https://automationexercise.com/products?search=Top`.
 
+## I-15 — "First/second product" (TC12, passos 5 e 7)
+Decisão (2026-11-09): primeiro e segundo card da lista de ALL PRODUCTS (hoje "Blue Top"
+e "Men Tshirt"). Passa o mouse no card e clica em "Add to cart".
+
+## I-16 — "Verify both products are added to Cart" (TC12, passo 9)
+Decisão (2026-11-09): o carrinho tem exatamente 2 linhas, e as linhas são "Blue Top"
+e "Men Tshirt", nessa ordem.
+
+## I-17 — "Verify their prices, quantity and total price" (TC12, passo 10)
+Decisão (2026-11-09): para cada uma das duas linhas: preço lido da tela; quantidade = 1;
+total = preço × quantidade (calculado a partir do preço lido). Hoje: Rs. 500 / 1 / Rs. 500
+e Rs. 400 / 1 / Rs. 400.
+
 ## I-03 — "Navigate to url 'http://automationexercise.com'" (passo 2, todos os casos)
 Decisão (2026-11-09): usar a URL literal do caso, `http://automationexercise.com`
 (o site redireciona para https). Sem `baseURL`.
