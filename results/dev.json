@@ -70,7 +70,7 @@
           "hasTouch": false,
           "defaultBrowserType": "chromium",
           "_optionConnectOptions": {
-            "wsEndpoint": "ws://127.0.0.1:61178/7fbcbdcc917a27c79d6f45f2ff0ba2ec"
+            "wsEndpoint": "ws://127.0.0.1:53097/b125d5ca8e69f45bda10f5ac47147aec"
           }
         },
         "dependencies": [],
@@ -112,13 +112,13 @@
   },
   "suites": [
     {
-      "title": "tc03-login-incorreto.spec.ts",
-      "file": "tc03-login-incorreto.spec.ts",
+      "title": "tc04-logout.spec.ts",
+      "file": "tc04-logout.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "TC03 - Login User with incorrect email and password",
+          "title": "TC04 - Logout User",
           "ok": true,
           "tags": [],
           "tests": [
@@ -133,7 +133,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 10944,
+                  "duration": 15088,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -141,38 +141,46 @@
                   "steps": [
                     {
                       "title": "1. Launch browser",
-                      "duration": 1
+                      "duration": 0
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 3401
+                      "duration": 3978
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 138
+                      "duration": 151
                     },
                     {
                       "title": "4. Click on 'Signup / Login' button",
-                      "duration": 763
+                      "duration": 800
                     },
                     {
                       "title": "5. Verify 'Login to your account' is visible",
-                      "duration": 164
+                      "duration": 268
                     },
                     {
-                      "title": "6. Enter incorrect email address and password",
-                      "duration": 68
+                      "title": "6. Enter correct email address and password",
+                      "duration": 155
                     },
                     {
                       "title": "7. Click 'login' button",
-                      "duration": 554
+                      "duration": 1581
                     },
                     {
-                      "title": "8. Verify error 'Your email or password is incorrect!' is visible",
-                      "duration": 188
+                      "title": "8. Verify that 'Logged in as username' is visible",
+                      "duration": 475
+                    },
+                    {
+                      "title": "9. Click 'Logout' button",
+                      "duration": 2152
+                    },
+                    {
+                      "title": "10. Verify that user is navigated to login page",
+                      "duration": 148
                     }
                   ],
-                  "startTime": "2026-11-09T12:29:36.395Z",
+                  "startTime": "2026-11-09T14:59:06.265Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -180,9 +188,9 @@
               "status": "expected"
             }
           ],
-          "id": "68fdd6b70d2b4909db9b-e775200fe7e3458955e8",
-          "file": "tc03-login-incorreto.spec.ts",
-          "line": 4,
+          "id": "f60d0df200613447a331-7aea97ba27cdc8d5d041",
+          "file": "tc04-logout.spec.ts",
+          "line": 3,
           "column": 1
         }
       ]
@@ -190,8 +198,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-09T12:29:30.083Z",
-    "duration": 17857.878,
+    "startTime": "2026-11-09T14:59:02.902Z",
+    "duration": 19046.807,
     "expected": 1,
     "skipped": 0,
     "unexpected": 0,

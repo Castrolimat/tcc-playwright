@@ -13,6 +13,18 @@ Decisão (2026-11-09): sem ação nem verificação própria; o navegador é abe
 Playwright. No código, o passo existe como `test.step` vazio, apenas para manter a
 numeração. Manual: abrir o navegador.
 
+## I-04 — "Enter correct email address and password" (TC04, passo 6)
+Decisão (2026-11-09): usar a conta fixa do `.env` (CONTA_FIXA_EMAIL / CONTA_FIXA_SENHA).
+Nunca clicar em "Delete Account" nessa conta.
+
+## I-05 — "Verify that 'Logged in as username' is visible" (TC04, passo 8)
+Decisão (2026-11-09): visível o texto "Logged in as " seguido de CONTA_FIXA_NOME,
+no cabeçalho.
+
+## I-06 — "Verify that user is navigated to login page" (TC04, passo 10)
+Decisão (2026-11-09): a URL é `https://automationexercise.com/login` E o texto
+"Login to your account" está visível.
+
 ## I-03 — "Navigate to url 'http://automationexercise.com'" (passo 2, todos os casos)
 Decisão (2026-11-09): usar a URL literal do caso, `http://automationexercise.com`
 (o site redireciona para https). Sem `baseURL`.
