@@ -15,6 +15,8 @@ export class CartPage {
   }
 
   async clicarProceedToCheckout() {
+    // O modal do checkout é aberto pelo script do site: clicado antes do "load", o botão não faz nada.
+    await this.page.waitForLoadState('load');
     await this.botaoProceedToCheckout.click();
   }
 

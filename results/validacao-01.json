@@ -1,0 +1,1010 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\ThiagoLaptop\\Desktop\\TCC\\tcc-playwright\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\ThiagoLaptop\\Desktop\\TCC\\tcc-playwright\\playwright.config.ts",
+    "rootDir": "C:/Users/ThiagoLaptop/Desktop/TCC/tcc-playwright/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/ThiagoLaptop/Desktop/TCC/tcc-playwright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/ThiagoLaptop/Desktop/TCC/tcc-playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\ThiagoLaptop\\Desktop\\TCC\\tcc-playwright\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\ThiagoLaptop\\Desktop\\TCC\\tcc-playwright\\tests",
+        "snapshotDir": "C:\\Users\\ThiagoLaptop\\Desktop\\TCC\\tcc-playwright\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 90000,
+        "use": {
+          "headless": false,
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "screenshot": "only-on-failure",
+          "video": "off",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.18 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results/validacao-01.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/validacao-01",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tc01-register-user.spec.ts",
+      "file": "tc01-register-user.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC01 - Register User",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10523,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "1. Launch browser",
+                      "duration": 1
+                    },
+                    {
+                      "title": "2. Navigate to url 'http://automationexercise.com'",
+                      "duration": 4415
+                    },
+                    {
+                      "title": "3. Verify that home page is visible successfully",
+                      "duration": 78
+                    },
+                    {
+                      "title": "4. Click on 'Signup / Login' button",
+                      "duration": 1040
+                    },
+                    {
+                      "title": "5. Verify 'New User Signup!' is visible",
+                      "duration": 38
+                    },
+                    {
+                      "title": "6. Enter name and email address",
+                      "duration": 100
+                    },
+                    {
+                      "title": "7. Click 'Signup' button",
+                      "duration": 605
+                    },
+                    {
+                      "title": "8. Verify that 'ENTER ACCOUNT INFORMATION' is visible",
+                      "duration": 34
+                    },
+                    {
+                      "title": "9. Fill details: Title, Name, Email, Password, Date of birth",
+                      "duration": 223
+                    },
+                    {
+                      "title": "10. Select checkbox 'Sign up for our newsletter!'",
+                      "duration": 82
+                    },
+                    {
+                      "title": "11. Select checkbox 'Receive special offers from our partners!'",
+                      "duration": 78
+                    },
+                    {
+                      "title": "12. Fill details: First name, Last name, Company, Address, Address2, Country, State, City, Zipcode, Mobile Number",
+                      "duration": 415
+                    },
+                    {
+                      "title": "13. Click 'Create Account button'",
+                      "duration": 1145
+                    },
+                    {
+                      "title": "14. Verify that 'ACCOUNT CREATED!' is visible",
+                      "duration": 29
+                    },
+                    {
+                      "title": "15. Click 'Continue' button",
+                      "duration": 574
+                    },
+                    {
+                      "title": "16. Verify that 'Logged in as username' is visible",
+                      "duration": 80
+                    },
+                    {
+                      "title": "17. Click 'Delete Account' button",
+                      "duration": 535
+                    },
+                    {
+                      "title": "18. Verify that 'ACCOUNT DELETED!' is visible and click 'Continue' button",
+                      "duration": 622
+                    }
+                  ],
+                  "startTime": "2026-11-10T00:55:46.334Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b8dd71664d500494ef17-eb1448e187df31066e35",
+          "file": "tc01-register-user.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "tc03-login-incorreto.spec.ts",
+      "file": "tc03-login-incorreto.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC03 - Login User with incorrect email and password",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5402,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "1. Launch browser",
+                      "duration": 0
+                    },
+                    {
+                      "title": "2. Navigate to url 'http://automationexercise.com'",
+                      "duration": 3933
+                    },
+                    {
+                      "title": "3. Verify that home page is visible successfully",
+                      "duration": 52
+                    },
+                    {
+                      "title": "4. Click on 'Signup / Login' button",
+                      "duration": 407
+                    },
+                    {
+                      "title": "5. Verify 'Login to your account' is visible",
+                      "duration": 78
+                    },
+                    {
+                      "title": "6. Enter incorrect email address and password",
+                      "duration": 80
+                    },
+                    {
+                      "title": "7. Click 'login' button",
+                      "duration": 377
+                    },
+                    {
+                      "title": "8. Verify error 'Your email or password is incorrect!' is visible",
+                      "duration": 63
+                    }
+                  ],
+                  "startTime": "2026-11-10T00:55:58.101Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68fdd6b70d2b4909db9b-e775200fe7e3458955e8",
+          "file": "tc03-login-incorreto.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "tc04-logout.spec.ts",
+      "file": "tc04-logout.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC04 - Logout User",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8974,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "1. Launch browser",
+                      "duration": 0
+                    },
+                    {
+                      "title": "2. Navigate to url 'http://automationexercise.com'",
+                      "duration": 4785
+                    },
+                    {
+                      "title": "3. Verify that home page is visible successfully",
+                      "duration": 55
+                    },
+                    {
+                      "title": "4. Click on 'Signup / Login' button",
+                      "duration": 419
+                    },
+                    {
+                      "title": "5. Verify 'Login to your account' is visible",
+                      "duration": 41
+                    },
+                    {
+                      "title": "6. Enter correct email address and password",
+                      "duration": 66
+                    },
+                    {
+                      "title": "7. Click 'login' button",
+                      "duration": 1500
+                    },
+                    {
+                      "title": "8. Verify that 'Logged in as username' is visible",
+                      "duration": 203
+                    },
+                    {
+                      "title": "9. Click 'Logout' button",
+                      "duration": 1534
+                    },
+                    {
+                      "title": "10. Verify that user is navigated to login page",
+                      "duration": 63
+                    }
+                  ],
+                  "startTime": "2026-11-10T00:56:03.535Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f60d0df200613447a331-7aea97ba27cdc8d5d041",
+          "file": "tc04-logout.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "tc06-contato.spec.ts",
+      "file": "tc06-contato.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC06 - Contact Us Form",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12174,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "1. Launch browser",
+                      "duration": 0
+                    },
+                    {
+                      "title": "2. Navigate to url 'http://automationexercise.com'",
+                      "duration": 4967
+                    },
+                    {
+                      "title": "3. Verify that home page is visible successfully",
+                      "duration": 53
+                    },
+                    {
+                      "title": "4. Click on 'Contact Us' button",
+                      "duration": 324
+                    },
+                    {
+                      "title": "5. Verify 'GET IN TOUCH' is visible",
+                      "duration": 102
+                    },
+                    {
+                      "title": "6. Enter name, email, subject and message",
+                      "duration": 180
+                    },
+                    {
+                      "title": "7. Upload file",
+                      "duration": 23
+                    },
+                    {
+                      "title": "8. Click 'Submit' button",
+                      "duration": 699
+                    },
+                    {
+                      "title": "9. Click OK button",
+                      "duration": 0
+                    },
+                    {
+                      "title": "10. Verify success message 'Success! Your details have been submitted successfully.' is visible",
+                      "duration": 14
+                    },
+                    {
+                      "title": "11. Click 'Home' button and verify that landed to home page successfully",
+                      "duration": 589
+                    }
+                  ],
+                  "startTime": "2026-11-10T00:56:12.542Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "27cef9e7c8a9e5ccbdd7-0999ae892e4f0bfc9b1e",
+          "file": "tc06-contato.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "tc08-produtos-detalhe.spec.ts",
+      "file": "tc08-produtos-detalhe.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC08 - Verify All Products and product detail page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12669,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "1. Launch browser",
+                      "duration": 1
+                    },
+                    {
+                      "title": "2. Navigate to url 'http://automationexercise.com'",
+                      "duration": 5296
+                    },
+                    {
+                      "title": "3. Verify that home page is visible successfully",
+                      "duration": 46
+                    },
+                    {
+                      "title": "4. Click on 'Products' button",
+                      "duration": 605
+                    },
+                    {
+                      "title": "5. Verify user is navigated to ALL PRODUCTS page successfully",
+                      "duration": 163
+                    },
+                    {
+                      "title": "6. The products list is visible",
+                      "duration": 13
+                    },
+                    {
+                      "title": "7. Click on 'View Product' of first product",
+                      "duration": 1112
+                    },
+                    {
+                      "title": "8. User is landed to product detail page",
+                      "duration": 106
+                    },
+                    {
+                      "title": "9. Verify that detail detail is visible: product name, category, price, availability, condition, brand",
+                      "duration": 71
+                    }
+                  ],
+                  "startTime": "2026-11-10T00:56:24.748Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d7e5454ed803a564a3f5-bd3580320a63724a4c9e",
+          "file": "tc08-produtos-detalhe.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "tc09-busca-produto.spec.ts",
+      "file": "tc09-busca-produto.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC09 - Search Product",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16179,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "1. Launch browser",
+                      "duration": 1
+                    },
+                    {
+                      "title": "2. Navigate to url 'http://automationexercise.com'",
+                      "duration": 5465
+                    },
+                    {
+                      "title": "3. Verify that home page is visible successfully",
+                      "duration": 47
+                    },
+                    {
+                      "title": "4. Click on 'Products' button",
+                      "duration": 581
+                    },
+                    {
+                      "title": "5. Verify user is navigated to ALL PRODUCTS page successfully",
+                      "duration": 48
+                    },
+                    {
+                      "title": "6. Enter product name in search input and click search button",
+                      "duration": 4675
+                    },
+                    {
+                      "title": "7. Verify 'SEARCHED PRODUCTS' is visible",
+                      "duration": 72
+                    },
+                    {
+                      "title": "8. Verify all the products related to search are visible",
+                      "duration": 59
+                    }
+                  ],
+                  "startTime": "2026-11-10T00:56:37.441Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbb16aa2640623ae2829-ed4a04c40ce0bc29a2d8",
+          "file": "tc09-busca-produto.spec.ts",
+          "line": 22,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "tc12-adicionar-carrinho.spec.ts",
+      "file": "tc12-adicionar-carrinho.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC12 - Add Products in Cart",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12230,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "1. Launch browser",
+                      "duration": 0
+                    },
+                    {
+                      "title": "2. Navigate to url 'http://automationexercise.com'",
+                      "duration": 4720
+                    },
+                    {
+                      "title": "3. Verify that home page is visible successfully",
+                      "duration": 66
+                    },
+                    {
+                      "title": "4. Click 'Products' button",
+                      "duration": 463
+                    },
+                    {
+                      "title": "5. Hover over first product and click 'Add to cart'",
+                      "duration": 3947
+                    },
+                    {
+                      "title": "6. Click 'Continue Shopping' button",
+                      "duration": 396
+                    },
+                    {
+                      "title": "7. Hover over second product and click 'Add to cart'",
+                      "duration": 1117
+                    },
+                    {
+                      "title": "8. Click 'View Cart' button",
+                      "duration": 882
+                    },
+                    {
+                      "title": "9. Verify both products are added to Cart",
+                      "duration": 74
+                    },
+                    {
+                      "title": "10. Verify their prices, quantity and total price",
+                      "duration": 114
+                    }
+                  ],
+                  "startTime": "2026-11-10T00:56:53.645Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d140379182df4f63738f-5c96fbee0a16b776de92",
+          "file": "tc12-adicionar-carrinho.spec.ts",
+          "line": 9,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "tc13-quantidade-carrinho.spec.ts",
+      "file": "tc13-quantidade-carrinho.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC13 - Verify Product quantity in Cart",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12011,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "1. Launch browser",
+                      "duration": 0
+                    },
+                    {
+                      "title": "2. Navigate to url 'http://automationexercise.com'",
+                      "duration": 5325
+                    },
+                    {
+                      "title": "3. Verify that home page is visible successfully",
+                      "duration": 58
+                    },
+                    {
+                      "title": "4. Click 'View Product' for any product on home page",
+                      "duration": 448
+                    },
+                    {
+                      "title": "5. Verify product detail is opened",
+                      "duration": 76
+                    },
+                    {
+                      "title": "6. Increase quantity to 4",
+                      "duration": 41
+                    },
+                    {
+                      "title": "7. Click 'Add to cart' button",
+                      "duration": 67
+                    },
+                    {
+                      "title": "8. Click 'View Cart' button",
+                      "duration": 709
+                    },
+                    {
+                      "title": "9. Verify that product is displayed in cart page with exact quantity",
+                      "duration": 73
+                    }
+                  ],
+                  "startTime": "2026-11-10T00:57:05.917Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c66a7fb06165a730fffc-8f946c41e6c937db362e",
+          "file": "tc13-quantidade-carrinho.spec.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "tc14-pedido-cadastro-checkout.spec.ts",
+      "file": "tc14-pedido-cadastro-checkout.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC14 - Place Order: Register while Checkout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 25045,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "1. Launch browser",
+                      "duration": 0
+                    },
+                    {
+                      "title": "2. Navigate to url 'http://automationexercise.com'",
+                      "duration": 4737
+                    },
+                    {
+                      "title": "3. Verify that home page is visible successfully",
+                      "duration": 72
+                    },
+                    {
+                      "title": "4. Add products to cart",
+                      "duration": 2890
+                    },
+                    {
+                      "title": "5. Click 'Cart' button",
+                      "duration": 415
+                    },
+                    {
+                      "title": "6. Verify that cart page is displayed",
+                      "duration": 90
+                    },
+                    {
+                      "title": "7. Click Proceed To Checkout",
+                      "duration": 71
+                    },
+                    {
+                      "title": "8. Click 'Register / Login' button",
+                      "duration": 493
+                    },
+                    {
+                      "title": "9. Fill all details in Signup and create account",
+                      "duration": 2187
+                    },
+                    {
+                      "title": "10. Verify 'ACCOUNT CREATED!' and click 'Continue' button",
+                      "duration": 665
+                    },
+                    {
+                      "title": "11. Verify ' Logged in as username' at top",
+                      "duration": 75
+                    },
+                    {
+                      "title": "12.Click 'Cart' button",
+                      "duration": 960
+                    },
+                    {
+                      "title": "13. Click 'Proceed To Checkout' button",
+                      "duration": 634
+                    },
+                    {
+                      "title": "14. Verify Address Details and Review Your Order",
+                      "duration": 138
+                    },
+                    {
+                      "title": "15. Enter description in comment text area and click 'Place Order'",
+                      "duration": 1040
+                    },
+                    {
+                      "title": "16. Enter payment details: Name on Card, Card Number, CVC, Expiration date",
+                      "duration": 186
+                    },
+                    {
+                      "title": "17. Click 'Pay and Confirm Order' button",
+                      "duration": 1688
+                    },
+                    {
+                      "title": "18. Verify success message 'Your order has been placed successfully!'",
+                      "duration": 66
+                    },
+                    {
+                      "title": "19. Click 'Delete Account' button",
+                      "duration": 435
+                    },
+                    {
+                      "title": "20. Verify 'ACCOUNT DELETED!' and click 'Continue' button",
+                      "duration": 2913
+                    }
+                  ],
+                  "startTime": "2026-11-10T00:57:17.953Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "17067026be1a308959f6-011a0dd28821fe2162f0",
+          "file": "tc14-pedido-cadastro-checkout.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "tc17-remover-carrinho.spec.ts",
+      "file": "tc17-remover-carrinho.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC17 - Remove Products From Cart",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8403,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "1. Launch browser",
+                      "duration": 0
+                    },
+                    {
+                      "title": "2. Navigate to url 'http://automationexercise.com'",
+                      "duration": 4048
+                    },
+                    {
+                      "title": "3. Verify that home page is visible successfully",
+                      "duration": 73
+                    },
+                    {
+                      "title": "4. Add products to cart",
+                      "duration": 2940
+                    },
+                    {
+                      "title": "5. Click 'Cart' button",
+                      "duration": 405
+                    },
+                    {
+                      "title": "6. Verify that cart page is displayed",
+                      "duration": 101
+                    },
+                    {
+                      "title": "7. Click 'X' button corresponding to particular product",
+                      "duration": 230
+                    },
+                    {
+                      "title": "8. Verify that product is removed from the cart",
+                      "duration": 338
+                    }
+                  ],
+                  "startTime": "2026-11-10T00:57:43.033Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "be6012d7f5db9406c9f9-2c014a25ec92e15a7fa0",
+          "file": "tc17-remover-carrinho.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-10T00:55:45.543Z",
+    "duration": 126511.25,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

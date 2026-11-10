@@ -6,7 +6,7 @@ export class ProductDetailPage {
   readonly campoQuantidade: Locator;
   readonly botaoAddToCart: Locator;
 
-  constructor(page: Page) {
+  constructor(private readonly page: Page) {
     this.informacoes = page.locator('.product-information');
     // O campo "Quantity" não tem data-qa nem label associada: usa-se o id.
     this.campoQuantidade = page.locator('#quantity');
@@ -18,6 +18,9 @@ export class ProductDetailPage {
   }
 
   async clicarAddToCart() {
+    // O botão (type="button", sem form) adiciona via script do site e abre o modal "Added!":
+    // clicado antes do "load", não faz nada.
+    await this.page.waitForLoadState('load');
     await this.botaoAddToCart.click();
   }
 
