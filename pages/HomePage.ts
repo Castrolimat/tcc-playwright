@@ -1,4 +1,5 @@
 import type { Locator, Page } from '@playwright/test';
+import { adicionarAoCarrinhoPeloHover } from './ProductCard';
 
 export class HomePage {
   readonly tituloPrincipal: Locator;
@@ -31,14 +32,8 @@ export class HomePage {
 
   /** Passa o mouse no card (indice 0 = primeiro) da lista "Features Items" e clica no "Add to cart" do overlay. */
   async adicionarAoCarrinhoPeloHover(indice: number) {
-    // Antes do "load" o layout ainda se mexe e o clique no overlay erra o alvo.
-    await this.page.waitForLoadState('load');
     const card = this.page.locator('.features_items .product-image-wrapper').nth(indice);
-    // Card inteiro na tela antes do hover: se o "Add to cart" do overlay ficar fora dela,
-    // o clique rola a página, o mouse sai do card e o overlay some.
-    await card.getByRole('link', { name: 'View Product' }).scrollIntoViewIfNeeded();
-    await card.hover();
-    await card.locator('.overlay-content').getByText('Add to cart').click();
+    await adicionarAoCarrinhoPeloHover(this.page, card);
   }
 
   async clicarCart() {
