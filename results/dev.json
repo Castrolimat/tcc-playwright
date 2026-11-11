@@ -1,10 +1,6 @@
 {
   "config": {
-    "argv": [
-      "C:\\Program Files\\nodejs\\node.exe",
-      "C:\\Users\\ThiagoLaptop\\Desktop\\TCC\\tcc-playwright\\node_modules\\@playwright\\test\\cli.js",
-      "test"
-    ],
+    "argv": [],
     "configFile": "C:\\Users\\ThiagoLaptop\\Desktop\\TCC\\tcc-playwright\\playwright.config.ts",
     "rootDir": "C:/Users/ThiagoLaptop/Desktop/TCC/tcc-playwright/tests",
     "failOnFlakyTests": false,
@@ -60,7 +56,7 @@
           "navigationTimeout": 30000,
           "screenshot": "only-on-failure",
           "video": "off",
-          "trace": "retain-on-failure",
+          "trace": "off",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.18 Safari/537.36",
           "viewport": {
             "width": 1280,
@@ -73,7 +69,11 @@
           "deviceScaleFactor": 1,
           "isMobile": false,
           "hasTouch": false,
-          "defaultBrowserType": "chromium"
+          "defaultBrowserType": "chromium",
+          "_optionContextReuseMode": "when-possible",
+          "_optionConnectOptions": {
+            "wsEndpoint": "ws://127.0.0.1:59821/c2258439849d25566b77a25e2fa841a4"
+          }
         },
         "dependencies": [],
         "ignoreSnapshots": false,
@@ -106,8 +106,8 @@
     },
     "shard": null,
     "tags": [],
-    "updateSnapshots": "default",
-    "updateSourceMethod": "patch",
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "3way",
     "version": "1.65.0",
     "workers": 1,
     "webServer": null
@@ -135,7 +135,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 15269,
+                  "duration": 10399,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -147,74 +147,74 @@
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 4264
+                      "duration": 3016
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 75
+                      "duration": 90
                     },
                     {
                       "title": "4. Click on 'Signup / Login' button",
-                      "duration": 530
+                      "duration": 583
                     },
                     {
                       "title": "5. Verify 'New User Signup!' is visible",
-                      "duration": 28
+                      "duration": 57
                     },
                     {
                       "title": "6. Enter name and email address",
-                      "duration": 129
+                      "duration": 47
                     },
                     {
                       "title": "7. Click 'Signup' button",
-                      "duration": 600
+                      "duration": 574
                     },
                     {
                       "title": "8. Verify that 'ENTER ACCOUNT INFORMATION' is visible",
-                      "duration": 89
+                      "duration": 78
                     },
                     {
                       "title": "9. Fill details: Title, Name, Email, Password, Date of birth",
-                      "duration": 270
+                      "duration": 428
                     },
                     {
                       "title": "10. Select checkbox 'Sign up for our newsletter!'",
-                      "duration": 66
+                      "duration": 56
                     },
                     {
                       "title": "11. Select checkbox 'Receive special offers from our partners!'",
-                      "duration": 49
+                      "duration": 51
                     },
                     {
                       "title": "12. Fill details: First name, Last name, Company, Address, Address2, Country, State, City, Zipcode, Mobile Number",
-                      "duration": 259
+                      "duration": 162
                     },
                     {
                       "title": "13. Click 'Create Account button'",
-                      "duration": 1192
+                      "duration": 1274
                     },
                     {
                       "title": "14. Verify that 'ACCOUNT CREATED!' is visible",
-                      "duration": 80
+                      "duration": 127
                     },
                     {
                       "title": "15. Click 'Continue' button",
-                      "duration": 710
+                      "duration": 607
                     },
                     {
                       "title": "16. Verify that 'Logged in as username' is visible",
-                      "duration": 82
+                      "duration": 336
                     },
                     {
                       "title": "17. Click 'Delete Account' button",
-                      "duration": 726
+                      "duration": 1119
                     },
                     {
                       "title": "18. Verify that 'ACCOUNT DELETED!' is visible and click 'Continue' button",
-                      "duration": 762
+                      "duration": 712
                     }
                   ],
-                  "startTime": "2026-11-10T01:18:38.541Z",
+                  "startTime": "2026-11-11T00:29:46.997Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -251,7 +251,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 7679,
+                  "duration": 3234,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -263,34 +263,34 @@
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 5764
+                      "duration": 1376
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 61
+                      "duration": 78
                     },
                     {
                       "title": "4. Click on 'Signup / Login' button",
-                      "duration": 407
+                      "duration": 436
                     },
                     {
                       "title": "5. Verify 'Login to your account' is visible",
-                      "duration": 32
+                      "duration": 108
                     },
                     {
                       "title": "6. Enter incorrect email address and password",
-                      "duration": 32
+                      "duration": 106
                     },
                     {
                       "title": "7. Click 'login' button",
-                      "duration": 1009
+                      "duration": 499
                     },
                     {
                       "title": "8. Verify error 'Your email or password is incorrect!' is visible",
-                      "duration": 56
+                      "duration": 88
                     }
                   ],
-                  "startTime": "2026-11-10T01:18:54.096Z",
+                  "startTime": "2026-11-11T00:29:58.124Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -327,7 +327,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 15845,
+                  "duration": 8337,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -339,42 +339,42 @@
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 5661
+                      "duration": 1247
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 69
+                      "duration": 78
                     },
                     {
                       "title": "4. Click on 'Signup / Login' button",
-                      "duration": 376
+                      "duration": 407
                     },
                     {
                       "title": "5. Verify 'Login to your account' is visible",
-                      "duration": 40
+                      "duration": 96
                     },
                     {
                       "title": "6. Enter correct email address and password",
-                      "duration": 51
+                      "duration": 79
                     },
                     {
                       "title": "7. Click 'login' button",
-                      "duration": 1428
+                      "duration": 4630
                     },
                     {
                       "title": "8. Verify that 'Logged in as username' is visible",
-                      "duration": 245
+                      "duration": 228
                     },
                     {
                       "title": "9. Click 'Logout' button",
-                      "duration": 6729
+                      "duration": 1128
                     },
                     {
                       "title": "10. Verify that user is navigated to login page",
-                      "duration": 881
+                      "duration": 81
                     }
                   ],
-                  "startTime": "2026-11-10T01:19:01.818Z",
+                  "startTime": "2026-11-11T00:30:01.411Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -411,7 +411,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 10744,
+                  "duration": 3362,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -419,35 +419,35 @@
                   "steps": [
                     {
                       "title": "1. Launch browser",
-                      "duration": 1
+                      "duration": 0
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 8465
+                      "duration": 1044
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 77
+                      "duration": 41
                     },
                     {
                       "title": "4. Click on 'Contact Us' button",
-                      "duration": 386
+                      "duration": 441
                     },
                     {
                       "title": "5. Verify 'GET IN TOUCH' is visible",
-                      "duration": 109
+                      "duration": 65
                     },
                     {
                       "title": "6. Enter name, email, subject and message",
-                      "duration": 100
+                      "duration": 111
                     },
                     {
                       "title": "7. Upload file",
-                      "duration": 23
+                      "duration": 46
                     },
                     {
                       "title": "8. Click 'Submit' button",
-                      "duration": 523
+                      "duration": 458
                     },
                     {
                       "title": "9. Click OK button",
@@ -455,14 +455,14 @@
                     },
                     {
                       "title": "10. Verify success message 'Success! Your details have been submitted successfully.' is visible",
-                      "duration": 16
+                      "duration": 13
                     },
                     {
                       "title": "11. Click 'Home' button and verify that landed to home page successfully",
-                      "duration": 655
+                      "duration": 687
                     }
                   ],
-                  "startTime": "2026-11-10T01:19:17.723Z",
+                  "startTime": "2026-11-11T00:30:09.786Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -499,7 +499,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 19392,
+                  "duration": 2982,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -511,38 +511,38 @@
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 16229
+                      "duration": 1284
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 80
+                      "duration": 62
                     },
                     {
                       "title": "4. Click on 'Products' button",
-                      "duration": 1064
+                      "duration": 441
                     },
                     {
                       "title": "5. Verify user is navigated to ALL PRODUCTS page successfully",
-                      "duration": 137
+                      "duration": 206
                     },
                     {
                       "title": "6. The products list is visible",
-                      "duration": 13
+                      "duration": 12
                     },
                     {
                       "title": "7. Click on 'View Product' of first product",
-                      "duration": 1063
+                      "duration": 462
                     },
                     {
                       "title": "8. User is landed to product detail page",
-                      "duration": 68
+                      "duration": 65
                     },
                     {
                       "title": "9. Verify that detail detail is visible: product name, category, price, availability, condition, brand",
-                      "duration": 119
+                      "duration": 69
                     }
                   ],
-                  "startTime": "2026-11-10T01:19:28.515Z",
+                  "startTime": "2026-11-11T00:30:13.181Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -579,7 +579,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 17924,
+                  "duration": 4093,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -587,38 +587,38 @@
                   "steps": [
                     {
                       "title": "1. Launch browser",
-                      "duration": 0
+                      "duration": 1
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 7899
+                      "duration": 1263
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 52
+                      "duration": 40
                     },
                     {
                       "title": "4. Click on 'Products' button",
-                      "duration": 1061
+                      "duration": 412
                     },
                     {
                       "title": "5. Verify user is navigated to ALL PRODUCTS page successfully",
-                      "duration": 124
+                      "duration": 223
                     },
                     {
                       "title": "6. Enter product name in search input and click search button",
-                      "duration": 7864
+                      "duration": 1460
                     },
                     {
                       "title": "7. Verify 'SEARCHED PRODUCTS' is visible",
-                      "duration": 64
+                      "duration": 120
                     },
                     {
                       "title": "8. Verify all the products related to search are visible",
-                      "duration": 23
+                      "duration": 19
                     }
                   ],
-                  "startTime": "2026-11-10T01:19:47.929Z",
+                  "startTime": "2026-11-11T00:30:16.196Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -655,7 +655,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 49004,
+                  "duration": 8137,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -667,42 +667,42 @@
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 27419
+                      "duration": 2016
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 99
+                      "duration": 60
                     },
                     {
                       "title": "4. Click 'Products' button",
-                      "duration": 1278
+                      "duration": 611
                     },
                     {
                       "title": "5. Hover over first product and click 'Add to cart'",
-                      "duration": 16581
+                      "duration": 2353
                     },
                     {
                       "title": "6. Click 'Continue Shopping' button",
-                      "duration": 899
+                      "duration": 935
                     },
                     {
                       "title": "7. Hover over second product and click 'Add to cart'",
-                      "duration": 1092
+                      "duration": 658
                     },
                     {
                       "title": "8. Click 'View Cart' button",
-                      "duration": 623
+                      "duration": 840
                     },
                     {
                       "title": "9. Verify both products are added to Cart",
-                      "duration": 85
+                      "duration": 97
                     },
                     {
                       "title": "10. Verify their prices, quantity and total price",
-                      "duration": 83
+                      "duration": 56
                     }
                   ],
-                  "startTime": "2026-11-10T01:20:05.880Z",
+                  "startTime": "2026-11-11T00:30:20.323Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -739,7 +739,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 12998,
+                  "duration": 4396,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -751,38 +751,38 @@
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 7781
+                      "duration": 2016
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 84
+                      "duration": 68
                     },
                     {
                       "title": "4. Click 'View Product' for any product on home page",
-                      "duration": 983
+                      "duration": 504
                     },
                     {
                       "title": "5. Verify product detail is opened",
-                      "duration": 46
+                      "duration": 87
                     },
                     {
                       "title": "6. Increase quantity to 4",
-                      "duration": 21
+                      "duration": 22
                     },
                     {
                       "title": "7. Click 'Add to cart' button",
-                      "duration": 449
+                      "duration": 462
                     },
                     {
                       "title": "8. Click 'View Cart' button",
-                      "duration": 704
+                      "duration": 764
                     },
                     {
                       "title": "9. Verify that product is displayed in cart page with exact quantity",
-                      "duration": 61
+                      "duration": 103
                     }
                   ],
-                  "startTime": "2026-11-10T01:20:54.917Z",
+                  "startTime": "2026-11-11T00:30:28.490Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -819,7 +819,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 39511,
+                  "duration": 17625,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -831,82 +831,82 @@
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 18903
+                      "duration": 1165
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 78
+                      "duration": 45
                     },
                     {
                       "title": "4. Add products to cart",
-                      "duration": 3479
+                      "duration": 3101
                     },
                     {
                       "title": "5. Click 'Cart' button",
-                      "duration": 676
+                      "duration": 555
                     },
                     {
                       "title": "6. Verify that cart page is displayed",
-                      "duration": 104
+                      "duration": 88
                     },
                     {
                       "title": "7. Click Proceed To Checkout",
-                      "duration": 332
+                      "duration": 981
                     },
                     {
                       "title": "8. Click 'Register / Login' button",
-                      "duration": 561
+                      "duration": 574
                     },
                     {
                       "title": "9. Fill all details in Signup and create account",
-                      "duration": 2274
+                      "duration": 2244
                     },
                     {
                       "title": "10. Verify 'ACCOUNT CREATED!' and click 'Continue' button",
-                      "duration": 747
+                      "duration": 826
                     },
                     {
                       "title": "11. Verify ' Logged in as username' at top",
-                      "duration": 108
+                      "duration": 171
                     },
                     {
                       "title": "12.Click 'Cart' button",
-                      "duration": 1111
+                      "duration": 781
                     },
                     {
                       "title": "13. Click 'Proceed To Checkout' button",
-                      "duration": 1042
+                      "duration": 1120
                     },
                     {
                       "title": "14. Verify Address Details and Review Your Order",
-                      "duration": 145
+                      "duration": 186
                     },
                     {
                       "title": "15. Enter description in comment text area and click 'Place Order'",
-                      "duration": 1436
+                      "duration": 1895
                     },
                     {
                       "title": "16. Enter payment details: Name on Card, Card Number, CVC, Expiration date",
-                      "duration": 166
+                      "duration": 108
                     },
                     {
                       "title": "17. Click 'Pay and Confirm Order' button",
-                      "duration": 1788
+                      "duration": 2094
                     },
                     {
                       "title": "18. Verify success message 'Your order has been placed successfully!'",
-                      "duration": 77
+                      "duration": 100
                     },
                     {
                       "title": "19. Click 'Delete Account' button",
-                      "duration": 487
+                      "duration": 627
                     },
                     {
                       "title": "20. Verify 'ACCOUNT DELETED!' and click 'Continue' button",
-                      "duration": 673
+                      "duration": 535
                     }
                   ],
-                  "startTime": "2026-11-10T01:21:07.959Z",
+                  "startTime": "2026-11-11T00:30:32.924Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -943,7 +943,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 10088,
+                  "duration": 7346,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -955,34 +955,34 @@
                     },
                     {
                       "title": "2. Navigate to url 'http://automationexercise.com'",
-                      "duration": 4711
+                      "duration": 1259
                     },
                     {
                       "title": "3. Verify that home page is visible successfully",
-                      "duration": 61
+                      "duration": 51
                     },
                     {
                       "title": "4. Add products to cart",
-                      "duration": 2949
+                      "duration": 3150
                     },
                     {
                       "title": "5. Click 'Cart' button",
-                      "duration": 545
+                      "duration": 397
                     },
                     {
                       "title": "6. Verify that cart page is displayed",
-                      "duration": 115
+                      "duration": 99
                     },
                     {
                       "title": "7. Click 'X' button corresponding to particular product",
-                      "duration": 516
+                      "duration": 1304
                     },
                     {
                       "title": "8. Verify that product is removed from the cart",
-                      "duration": 872
+                      "duration": 859
                     }
                   ],
-                  "startTime": "2026-11-10T01:21:47.509Z",
+                  "startTime": "2026-11-11T00:30:50.591Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -1000,8 +1000,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-10T01:18:37.788Z",
-    "duration": 200447.527,
+    "startTime": "2026-11-11T00:29:45.332Z",
+    "duration": 72686.35499999998,
     "expected": 10,
     "skipped": 0,
     "unexpected": 0,
